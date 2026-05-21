@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Magpie EV
 
-## Getting Started
+Product catalog for brand-new electric vehicles worldwide. Browse inventory and contact via WhatsApp — no online checkout.
 
-First, run the development server:
+## Stack
+
+- Next.js 16 (App Router)
+- TypeScript, Tailwind CSS v4
+- next-intl (English active; more locales stubbed in switcher)
+- next-themes (light / dark / system)
+
+## Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) — middleware redirects to `/en`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Import catalog from Excel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Price lists in `d:\Magpie EV\` (parent folder):
 
-## Learn More
+- `Alice BYD price list 2026.xlsx`
+- `Alice Vehicle PriceList 2026.xlsx`
+- `ZEEKR 9X  17.05.2026.xlsx`
+- `Voyah.xlsx` (re-export if corrupt)
 
-To learn more about Next.js, take a look at the following resources:
+After updating spreadsheets, run:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run import:catalog
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This regenerates `src/data/imported-catalog.json` (127+ vehicles with colours, trims, USD/CNY prices).
 
-## Deploy on Vercel
+Vehicle photos are downloaded per model line into `public/images/vehicles/` (via [imagin.studio](https://imagin.studio) renders). Re-run after import:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run import:images
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Customize
+
+- **Inventory**: re-run `npm run import:catalog` or edit `src/data/imported-catalog.json`
+- **Brands**: derived from import in `imported-catalog.json`
+- **Contact defaults**: `src/config/site.ts`
+- **UI copy**: `messages/en.json`
+- **Colors**: `src/app/globals.css` (Stripe-inspired tokens)
+
+## Production
+
+```bash
+npm run build
+npm start
+```
