@@ -1,0 +1,6235 @@
+{
+  "generatedAt": "2026-05-21T13:43:11.438Z",
+  "vehicleCount": 127,
+  "errors": [
+    {
+      "file": "Voyah.xlsx",
+      "error": "Bad compressed size: 214 != 169478669 (file may be corrupt — please re-save and re-upload)"
+    }
+  ],
+  "brands": [
+    {
+      "slug": "byd",
+      "name": {
+        "en": "BYD"
+      },
+      "country": "China",
+      "logoInitials": "BYD",
+      "description": {
+        "en": "Full BYD EV range from Alice 2026 price list — multiple trims and color combinations."
+      }
+    },
+    {
+      "slug": "zeekr",
+      "name": {
+        "en": "Zeekr"
+      },
+      "country": "China",
+      "logoInitials": "ZK",
+      "description": {
+        "en": "Premium Geely-group EVs. Zeekr 9X inventory with VIN-level availability."
+      }
+    },
+    {
+      "slug": "lynk-co",
+      "name": {
+        "en": "Lynk & Co"
+      },
+      "country": "China",
+      "logoInitials": "L&C",
+      "description": {
+        "en": "Lynk & Co 900 and hybrid/EV models — export pricing from partner list."
+      }
+    },
+    {
+      "slug": "voyah",
+      "name": {
+        "en": "Voyah"
+      },
+      "country": "China",
+      "logoInitials": "VY",
+      "description": {
+        "en": "Dongfeng premium EV brand — contact for Voyah pricing (file pending re-upload)."
+      }
+    },
+    {
+      "slug": "xpeng",
+      "name": {
+        "en": "XPeng"
+      },
+      "country": "China",
+      "logoInitials": "XP",
+      "description": {
+        "en": "Smart EVs with advanced driver assistance — contact for export pricing and availability."
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "slug": "byd-sealion-06ev-2025model-2026model-520-leader-edition",
+      "brandSlug": "byd",
+      "series": "Sealion 06EV（2025model-2026model）",
+      "modelCode": "520 Leader Edition",
+      "name": {
+        "en": "Sealion 06EV 520 Leader Edition"
+      },
+      "description": {
+        "en": "BYD Sealion 06EV 520 Leader Edition. 10 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-sealion.jpg"
+      ],
+      "specs": {
+        "rangeKm": 520,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 17301,
+        "currency": "USD",
+        "displayNote": "FCA from ¥125,433 · Guide ¥143,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Smoky Grey",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 143800,
+          "fcaPriceRmb": 125433
+        },
+        {
+          "exterior": "Smoky Grey",
+          "interior": "Night Black",
+          "guidePriceRmb": 143800,
+          "fcaPriceRmb": 125433
+        },
+        {
+          "exterior": "Ocean Blue",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 143800,
+          "fcaPriceRmb": 125433
+        },
+        {
+          "exterior": "Ocean Blue",
+          "interior": "Night Black",
+          "guidePriceRmb": 143800,
+          "fcaPriceRmb": 125433
+        },
+        {
+          "exterior": "Warm White",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 143800,
+          "fcaPriceRmb": 125433
+        },
+        {
+          "exterior": "Warm White",
+          "interior": "Night Black",
+          "guidePriceRmb": 143800,
+          "fcaPriceRmb": 125433
+        },
+        {
+          "exterior": "Snowy White",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 143800,
+          "fcaPriceRmb": 125433
+        },
+        {
+          "exterior": "Snowy White",
+          "interior": "Night Black",
+          "guidePriceRmb": 143800,
+          "fcaPriceRmb": 125433
+        },
+        {
+          "exterior": "Cloud Sea Gray",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 143800,
+          "fcaPriceRmb": 125433
+        },
+        {
+          "exterior": "Cloud Sea Gray",
+          "interior": "Night Black",
+          "guidePriceRmb": 143800,
+          "fcaPriceRmb": 125433
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      },
+      "featured": true
+    },
+    {
+      "slug": "byd-sealion-05ev-2025model-605leader-plus-edition",
+      "brandSlug": "byd",
+      "series": "Sealion 05EV（2025model）",
+      "modelCode": "605Leader Plus Edition",
+      "name": {
+        "en": "Sealion 05EV 605Leader Plus Edition"
+      },
+      "description": {
+        "en": "BYD Sealion 05EV 605Leader Plus Edition. 10 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-sealion.jpg"
+      ],
+      "specs": {
+        "rangeKm": 605,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 20158,
+        "currency": "USD",
+        "displayNote": "FCA from ¥146,144 · Guide ¥163,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Smoky Grey",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 163800,
+          "fcaPriceRmb": 146144
+        },
+        {
+          "exterior": "Smoky Grey",
+          "interior": "Night Black",
+          "guidePriceRmb": 163800,
+          "fcaPriceRmb": 146144
+        },
+        {
+          "exterior": "Ocean Blue",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 163800,
+          "fcaPriceRmb": 146144
+        },
+        {
+          "exterior": "Ocean Blue",
+          "interior": "Night Black",
+          "guidePriceRmb": 163800,
+          "fcaPriceRmb": 146144
+        },
+        {
+          "exterior": "Warm White",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 163800,
+          "fcaPriceRmb": 146144
+        },
+        {
+          "exterior": "Warm White",
+          "interior": "Night Black",
+          "guidePriceRmb": 163800,
+          "fcaPriceRmb": 146144
+        },
+        {
+          "exterior": "Snowy White",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 163800,
+          "fcaPriceRmb": 146144
+        },
+        {
+          "exterior": "Snowy White",
+          "interior": "Night Black",
+          "guidePriceRmb": 163800,
+          "fcaPriceRmb": 146144
+        },
+        {
+          "exterior": "Cloud Sea Gray",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 163800,
+          "fcaPriceRmb": 146144
+        },
+        {
+          "exterior": "Cloud Sea Gray",
+          "interior": "Night Black",
+          "guidePriceRmb": 163800,
+          "fcaPriceRmb": 146144
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      },
+      "featured": true
+    },
+    {
+      "slug": "byd-sealion-06dm-i-2025model-520-pilot-edition",
+      "brandSlug": "byd",
+      "series": "Sealion 06DM-i（2025model）",
+      "modelCode": "520 Pilot Edition",
+      "name": {
+        "en": "Sealion 06DM-i 520 Pilot Edition"
+      },
+      "description": {
+        "en": "BYD Sealion 06DM-i 520 Pilot Edition. 8 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-sealion.jpg"
+      ],
+      "specs": {
+        "rangeKm": 520,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 15262,
+        "currency": "USD",
+        "displayNote": "FCA from ¥110,652 · Guide ¥127,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Muchuan Green",
+          "interior": "Starry Sky Black",
+          "guidePriceRmb": 127800,
+          "fcaPriceRmb": 110652
+        },
+        {
+          "exterior": "Muchuan Green",
+          "interior": "Ocean Glow Gray",
+          "guidePriceRmb": 127800,
+          "fcaPriceRmb": 110652
+        },
+        {
+          "exterior": "Ocean White",
+          "interior": "Starry Sky Black",
+          "guidePriceRmb": 127800,
+          "fcaPriceRmb": 110652
+        },
+        {
+          "exterior": "Ocean White",
+          "interior": "Ocean Glow Gray",
+          "guidePriceRmb": 127800,
+          "fcaPriceRmb": 110652
+        },
+        {
+          "exterior": "Jun Kiln Gray",
+          "interior": "Starry Sky Black",
+          "guidePriceRmb": 127800,
+          "fcaPriceRmb": 110652
+        },
+        {
+          "exterior": "Jun Kiln Gray",
+          "interior": "Ocean Glow Gray",
+          "guidePriceRmb": 127800,
+          "fcaPriceRmb": 110652
+        },
+        {
+          "exterior": "Warm White",
+          "interior": "Starry Sky Black",
+          "guidePriceRmb": 127800,
+          "fcaPriceRmb": 110652
+        },
+        {
+          "exterior": "Warm White",
+          "interior": "Ocean Glow Gray",
+          "guidePriceRmb": 127800,
+          "fcaPriceRmb": 110652
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      },
+      "featured": true
+    },
+    {
+      "slug": "byd-2025model-qin-ev-replace-e2-2026p-170-leader-pro-edition",
+      "brandSlug": "byd",
+      "series": "2025model Qin EV（Replace E2）2026P",
+      "modelCode": "170 Leader PRO Edition",
+      "name": {
+        "en": "2025model Qin EV2026P 170 Leader PRO Edition"
+      },
+      "description": {
+        "en": "BYD 2025model Qin EV2026P 170 Leader PRO Edition. 10 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-qin.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 17613,
+        "currency": "USD",
+        "displayNote": "FCA from ¥127,695 · Guide ¥146,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Smoky Grey",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 146800,
+          "fcaPriceRmb": 127695
+        },
+        {
+          "exterior": "Smoky Grey",
+          "interior": "Night Black",
+          "guidePriceRmb": 146800,
+          "fcaPriceRmb": 127695
+        },
+        {
+          "exterior": "Ocean Blue",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 146800,
+          "fcaPriceRmb": 127695
+        },
+        {
+          "exterior": "Ocean Blue",
+          "interior": "Night Black",
+          "guidePriceRmb": 146800,
+          "fcaPriceRmb": 127695
+        },
+        {
+          "exterior": "Warm White",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 146800,
+          "fcaPriceRmb": 127695
+        },
+        {
+          "exterior": "Warm White",
+          "interior": "Night Black",
+          "guidePriceRmb": 146800,
+          "fcaPriceRmb": 127695
+        },
+        {
+          "exterior": "Ocean White",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 146800,
+          "fcaPriceRmb": 127695
+        },
+        {
+          "exterior": "Ocean White",
+          "interior": "Night Black",
+          "guidePriceRmb": 146800,
+          "fcaPriceRmb": 127695
+        },
+        {
+          "exterior": "Cloud Sea Gray",
+          "interior": "Ocean Grey",
+          "guidePriceRmb": 146800,
+          "fcaPriceRmb": 127695
+        },
+        {
+          "exterior": "Cloud Sea Gray",
+          "interior": "Night Black",
+          "guidePriceRmb": 146800,
+          "fcaPriceRmb": 127695
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      },
+      "featured": true
+    },
+    {
+      "slug": "byd-e7-replace-e2-2026p-450km-standard-edition",
+      "brandSlug": "byd",
+      "series": "E7（Replace E2）2026P",
+      "modelCode": "450KM Standard Edition",
+      "name": {
+        "en": "E72026P 450KM Standard Edition"
+      },
+      "description": {
+        "en": "BYD E72026P 450KM Standard Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-compact.jpg"
+      ],
+      "specs": {
+        "rangeKm": 450,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 10577,
+        "currency": "USD",
+        "displayNote": "FCA from ¥76,681 · Guide ¥168,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "White",
+          "interior": "black",
+          "guidePriceRmb": 168800,
+          "fcaPriceRmb": 76681
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      },
+      "featured": true
+    },
+    {
+      "slug": "byd-e7-replace-e2-2026p-450km-smart-mobility-edition",
+      "brandSlug": "byd",
+      "series": "E7（Replace E2）2026P",
+      "modelCode": "450KM Smart Mobility Edition",
+      "name": {
+        "en": "E72026P 450KM Smart Mobility Edition"
+      },
+      "description": {
+        "en": "BYD E72026P 450KM Smart Mobility Edition. 2 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-compact.jpg"
+      ],
+      "specs": {
+        "rangeKm": 450,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 11064,
+        "currency": "USD",
+        "displayNote": "FCA from ¥80,217 · Guide ¥129,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Crystal White",
+          "interior": "black",
+          "guidePriceRmb": 129800,
+          "fcaPriceRmb": 80217
+        },
+        {
+          "exterior": "Time Gray",
+          "interior": "black",
+          "guidePriceRmb": 129800,
+          "fcaPriceRmb": 80217
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      },
+      "featured": true
+    },
+    {
+      "slug": "byd-han-dm-i-adas-version-2025p-520km-smart-mobility-edition",
+      "brandSlug": "byd",
+      "series": "HAN DM-i ADAS version（2025P）",
+      "modelCode": "520KM Smart Mobility Edition",
+      "name": {
+        "en": "HAN DM-i ADAS version 520KM Smart Mobility Edition"
+      },
+      "description": {
+        "en": "BYD HAN DM-i ADAS version 520KM Smart Mobility Edition. 2 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-han.jpg"
+      ],
+      "specs": {
+        "rangeKm": 520,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 12030,
+        "currency": "USD",
+        "displayNote": "FCA from ¥87,217 · Guide ¥135,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Crystal White",
+          "interior": "black",
+          "guidePriceRmb": 135800,
+          "fcaPriceRmb": 87217
+        },
+        {
+          "exterior": "Time Gray",
+          "interior": "black",
+          "guidePriceRmb": 135800,
+          "fcaPriceRmb": 87217
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      },
+      "featured": true
+    },
+    {
+      "slug": "byd-han-dm-i-adas-version-2025p-125km-premium-edition",
+      "brandSlug": "byd",
+      "series": "HAN DM-i ADAS version（2025P）",
+      "modelCode": "125KM Premium Edition",
+      "name": {
+        "en": "HAN DM-i ADAS version 125KM Premium Edition"
+      },
+      "description": {
+        "en": "BYD HAN DM-i ADAS version 125KM Premium Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-han.jpg"
+      ],
+      "specs": {
+        "rangeKm": 125,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 19512,
+        "currency": "USD",
+        "displayNote": "FCA from ¥141,460 · Guide ¥185,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 185800,
+          "fcaPriceRmb": 141460
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      },
+      "featured": true
+    },
+    {
+      "slug": "byd-2026model-song-l-dm-i-2025p-125km-honor-edition",
+      "brandSlug": "byd",
+      "series": "2026model SONG L DM-i（2025P）",
+      "modelCode": "125KM Honor Edition",
+      "name": {
+        "en": "2026model SONG L DM-i 125KM Honor Edition"
+      },
+      "description": {
+        "en": "BYD 2026model SONG L DM-i 125KM Honor Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-song.jpg"
+      ],
+      "specs": {
+        "rangeKm": 125,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 20592,
+        "currency": "USD",
+        "displayNote": "FCA from ¥149,292 · Guide ¥195,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 195800,
+          "fcaPriceRmb": 149292
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-qin-l-ev-2025p-130km-beyond-edition",
+      "brandSlug": "byd",
+      "series": "QIN L EV（2025P）",
+      "modelCode": "130KM Beyond Edition",
+      "name": {
+        "en": "QIN L EV 130KM Beyond Edition"
+      },
+      "description": {
+        "en": "BYD QIN L EV 130KM Beyond Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-qin.jpg"
+      ],
+      "specs": {
+        "rangeKm": 130,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 16820,
+        "currency": "USD",
+        "displayNote": "FCA from ¥121,946 · Guide ¥139,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Jade Luster White",
+          "interior": "Dusk Cloud Gray",
+          "guidePriceRmb": 139800,
+          "fcaPriceRmb": 121946
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026model-seal07dm-i-545km-yunlian-type",
+      "brandSlug": "byd",
+      "series": "2026MODEL Seal07DM-i",
+      "modelCode": "545KM Yunlian Type",
+      "name": {
+        "en": "2026MODEL Seal07DM-i 545KM Yunlian Type"
+      },
+      "description": {
+        "en": "BYD 2026MODEL Seal07DM-i 545KM Yunlian Type. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 545,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 14392,
+        "currency": "USD",
+        "displayNote": "FCA from ¥104,345 · Guide ¥139,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 139800,
+          "fcaPriceRmb": 104345
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026model-seal07-dm-i-1-5t-135km-premium-edition",
+      "brandSlug": "byd",
+      "series": "2026MODEL Seal07 DM-i",
+      "modelCode": "1.5T 135KM Premium Edition",
+      "name": {
+        "en": "2026MODEL Seal07 DM-i 1.5T 135KM Premium Edition"
+      },
+      "description": {
+        "en": "BYD 2026MODEL Seal07 DM-i 1.5T 135KM Premium Edition. 8 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 135,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 17547,
+        "currency": "USD",
+        "displayNote": "FCA from ¥127,214 · Guide ¥159,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Warm Smoky Tea",
+          "interior": "Stream Light Gray",
+          "guidePriceRmb": 159800,
+          "fcaPriceRmb": 127214
+        },
+        {
+          "exterior": "Warm Smoky Tea",
+          "interior": "Grace Rouge Red",
+          "guidePriceRmb": 159800,
+          "fcaPriceRmb": 127214
+        },
+        {
+          "exterior": "Atlantic Gray",
+          "interior": "Stream Light Gray",
+          "guidePriceRmb": 159800,
+          "fcaPriceRmb": 127214
+        },
+        {
+          "exterior": "Atlantic Gray",
+          "interior": "Grace Rouge Red",
+          "guidePriceRmb": 159800,
+          "fcaPriceRmb": 127214
+        },
+        {
+          "exterior": "Obsidian Black",
+          "interior": "Stream Light Gray",
+          "guidePriceRmb": 159800,
+          "fcaPriceRmb": 127214
+        },
+        {
+          "exterior": "Obsidian Black",
+          "interior": "Grace Rouge Red",
+          "guidePriceRmb": 159800,
+          "fcaPriceRmb": 127214
+        },
+        {
+          "exterior": "Cloud Sea Gray",
+          "interior": "Stream Light Gray",
+          "guidePriceRmb": 159800,
+          "fcaPriceRmb": 127214
+        },
+        {
+          "exterior": "Cloud Sea Gray",
+          "interior": "Grace Rouge Red",
+          "guidePriceRmb": 159800,
+          "fcaPriceRmb": 127214
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-seal06-dmi-1-5t-230km-honor-edition",
+      "brandSlug": "byd",
+      "series": "Seal06 DMi",
+      "modelCode": "1.5T 230KM Honor Edition",
+      "name": {
+        "en": "Seal06 DMi 1.5T 230KM Honor Edition"
+      },
+      "description": {
+        "en": "BYD Seal06 DMi 1.5T 230KM Honor Edition. 7 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 230,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 18927,
+        "currency": "USD",
+        "displayNote": "FCA from ¥137,223 · Guide ¥169,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Warm Smoky Tea",
+          "interior": "Stream Light Gray",
+          "guidePriceRmb": 169800,
+          "fcaPriceRmb": 137223
+        },
+        {
+          "exterior": "Atlantic Gray",
+          "interior": "Stream Light Gray",
+          "guidePriceRmb": 169800,
+          "fcaPriceRmb": 137223
+        },
+        {
+          "exterior": "Atlantic Gray",
+          "interior": "Grace Rouge Red",
+          "guidePriceRmb": 169800,
+          "fcaPriceRmb": 137223
+        },
+        {
+          "exterior": "Obsidian Black",
+          "interior": "Stream Light Gray",
+          "guidePriceRmb": 169800,
+          "fcaPriceRmb": 137223
+        },
+        {
+          "exterior": "Obsidian Black",
+          "interior": "Grace Rouge Red",
+          "guidePriceRmb": 169800,
+          "fcaPriceRmb": 137223
+        },
+        {
+          "exterior": "Sea of Clouds Gray",
+          "interior": "Stream Light Gray",
+          "guidePriceRmb": 169800,
+          "fcaPriceRmb": 137223
+        },
+        {
+          "exterior": "Sea of Clouds Gray",
+          "interior": "Grace Rouge Red",
+          "guidePriceRmb": 169800,
+          "fcaPriceRmb": 137223
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-seal06-dmi-128km-luxury",
+      "brandSlug": "byd",
+      "series": "Seal06 DMi",
+      "modelCode": "128KM Luxury",
+      "name": {
+        "en": "Seal06 DMi 128KM Luxury"
+      },
+      "description": {
+        "en": "BYD Seal06 DMi 128KM Luxury. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 128,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 10845,
+        "currency": "USD",
+        "displayNote": "FCA from ¥78,625 · Guide ¥96,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 96800,
+          "fcaPriceRmb": 78625
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-seal06-gt-2026p-128km-smart-enjoy-edition",
+      "brandSlug": "byd",
+      "series": "Seal06 GT（2026P）",
+      "modelCode": "128KM Smart Enjoy Edition",
+      "name": {
+        "en": "Seal06 GT 128KM Smart Enjoy Edition"
+      },
+      "description": {
+        "en": "BYD Seal06 GT 128KM Smart Enjoy Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-seal06-gt.jpg"
+      ],
+      "specs": {
+        "rangeKm": 128,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 12087,
+        "currency": "USD",
+        "displayNote": "FCA from ¥87,634 · Guide ¥106,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 106800,
+          "fcaPriceRmb": 87634
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-seal06-gt-2026p-505-ocean-wave-edition",
+      "brandSlug": "byd",
+      "series": "Seal06 GT（2026P）",
+      "modelCode": "505  Ocean Wave Edition",
+      "name": {
+        "en": "Seal06 GT 505  Ocean Wave Edition"
+      },
+      "description": {
+        "en": "BYD Seal06 GT 505  Ocean Wave Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-seal06-gt.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 14913,
+        "currency": "USD",
+        "displayNote": "FCA from ¥108,117 · Guide ¥136,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 136800,
+          "fcaPriceRmb": 108117
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-han-l-dm-505-ocean-wave-plus-edition",
+      "brandSlug": "byd",
+      "series": "HAN L DM",
+      "modelCode": "505 Ocean Wave Plus Edition",
+      "name": {
+        "en": "HAN L DM 505 Ocean Wave Plus Edition"
+      },
+      "description": {
+        "en": "BYD HAN L DM 505 Ocean Wave Plus Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-han.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 16060,
+        "currency": "USD",
+        "displayNote": "FCA from ¥116,433 · Guide ¥146,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 146800,
+          "fcaPriceRmb": 116433
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-han-l-dm-200km-lidar-premium-type",
+      "brandSlug": "byd",
+      "series": "HAN L DM",
+      "modelCode": "200KM LiDAR Premium Type",
+      "name": {
+        "en": "HAN L DM 200KM LiDAR Premium Type"
+      },
+      "description": {
+        "en": "BYD HAN L DM 200KM LiDAR Premium Type. 2 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-han.jpg"
+      ],
+      "specs": {
+        "rangeKm": 200,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 23199,
+        "currency": "USD",
+        "displayNote": "FCA from ¥168,191 · Guide ¥209,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Blade Gray",
+          "interior": "Satin Brown",
+          "guidePriceRmb": 209800,
+          "fcaPriceRmb": 168191
+        },
+        {
+          "exterior": "Blade Gray",
+          "interior": "Cloud Brocade Gray",
+          "guidePriceRmb": 209800,
+          "fcaPriceRmb": 168191
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-sealion-07d-m-i-200km-lidar-flagship-edition",
+      "brandSlug": "byd",
+      "series": "SEALION 07D M-i",
+      "modelCode": "200KM LiDAR Flagship Edition",
+      "name": {
+        "en": "SEALION 07D M-i 200KM LiDAR Flagship Edition"
+      },
+      "description": {
+        "en": "BYD SEALION 07D M-i 200KM LiDAR Flagship Edition. 6 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-sealion.jpg"
+      ],
+      "specs": {
+        "rangeKm": 200,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 25266,
+        "currency": "USD",
+        "displayNote": "FCA from ¥183,176 · Guide ¥229,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Luminous Silver",
+          "interior": "Satin Brown",
+          "guidePriceRmb": 229800,
+          "fcaPriceRmb": 183176
+        },
+        {
+          "exterior": "Luminous Silver",
+          "interior": "Cloud Brocade Gray",
+          "guidePriceRmb": 229800,
+          "fcaPriceRmb": 183176
+        },
+        {
+          "exterior": "Blade Gray",
+          "interior": "Satin Brown",
+          "guidePriceRmb": 229800,
+          "fcaPriceRmb": 183176
+        },
+        {
+          "exterior": "Blade Gray",
+          "interior": "Cloud Brocade Gray",
+          "guidePriceRmb": 229800,
+          "fcaPriceRmb": 183176
+        },
+        {
+          "exterior": "Armour Black",
+          "interior": "Cloud Brocade Gray",
+          "guidePriceRmb": 229800,
+          "fcaPriceRmb": 183176
+        },
+        {
+          "exterior": "Ink Bamboo Green",
+          "interior": "Satin Brown",
+          "guidePriceRmb": 229800,
+          "fcaPriceRmb": 183176
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-sealion-07d-m-i-150-leading-edition",
+      "brandSlug": "byd",
+      "series": "SEALION 07D M-i",
+      "modelCode": "150 Leading Edition",
+      "name": {
+        "en": "SEALION 07D M-i 150 Leading Edition"
+      },
+      "description": {
+        "en": "BYD SEALION 07D M-i 150 Leading Edition. 3 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-sealion.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 20363,
+        "currency": "USD",
+        "displayNote": "FCA from ¥147,635 · Guide ¥169,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Atlantic Gray",
+          "interior": "Dusk Blue",
+          "guidePriceRmb": 169800,
+          "fcaPriceRmb": 147635
+        },
+        {
+          "exterior": "Smoky Grey",
+          "interior": "Dusk Blue",
+          "guidePriceRmb": 169800,
+          "fcaPriceRmb": 147635
+        },
+        {
+          "exterior": "Obsidian Black",
+          "interior": "Dusk Blue",
+          "guidePriceRmb": 169800,
+          "fcaPriceRmb": 147635
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-song-l-ev-150-leading-plus-edition",
+      "brandSlug": "byd",
+      "series": "SONG L EV",
+      "modelCode": "150 Leading Plus Edition",
+      "name": {
+        "en": "SONG L EV 150 Leading Plus Edition"
+      },
+      "description": {
+        "en": "BYD SONG L EV 150 Leading Plus Edition. 2 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-song.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 21462,
+        "currency": "USD",
+        "displayNote": "FCA from ¥155,597 · Guide ¥179,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Smoky Grey",
+          "interior": "Dusk Blue",
+          "guidePriceRmb": 179800,
+          "fcaPriceRmb": 155597
+        },
+        {
+          "exterior": "Obsidian Black",
+          "interior": "Dusk Blue",
+          "guidePriceRmb": 179800,
+          "fcaPriceRmb": 155597
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-seagull-id-edition-550km-excellence-edition",
+      "brandSlug": "byd",
+      "series": "SEAGULL ID Edition",
+      "modelCode": "550KM Excellence Edition",
+      "name": {
+        "en": "SEAGULL ID Edition 550KM Excellence Edition"
+      },
+      "description": {
+        "en": "BYD SEAGULL ID Edition 550KM Excellence Edition. 4 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 18425,
+        "currency": "USD",
+        "displayNote": "FCA from ¥133,584 · Guide ¥189,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Dusk Star Gray",
+          "interior": "Danxia Red",
+          "guidePriceRmb": 189800,
+          "fcaPriceRmb": 133584
+        },
+        {
+          "exterior": "Cosmic Black",
+          "interior": "Danxia Red",
+          "guidePriceRmb": 189800,
+          "fcaPriceRmb": 133584
+        },
+        {
+          "exterior": "—",
+          "interior": "Void Mystic Gray",
+          "guidePriceRmb": 189800,
+          "fcaPriceRmb": 133584
+        },
+        {
+          "exterior": "Bright Moon White",
+          "interior": "Danxia Red",
+          "guidePriceRmb": 189800,
+          "fcaPriceRmb": 133584
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-seagull-id-edition-vitality-edition-305km",
+      "brandSlug": "byd",
+      "series": "SEAGULL ID Edition",
+      "modelCode": "Vitality Edition(305km)",
+      "name": {
+        "en": "SEAGULL ID Edition Vitality Edition(305km)"
+      },
+      "description": {
+        "en": "BYD SEAGULL ID Edition Vitality Edition(305km). 2 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 305,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 7938,
+        "currency": "USD",
+        "displayNote": "FCA from ¥57,550 · Guide ¥69,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Warm White",
+          "interior": "Pink",
+          "guidePriceRmb": 69800,
+          "fcaPriceRmb": 57550
+        },
+        {
+          "exterior": "Warm White",
+          "interior": "Blue",
+          "guidePriceRmb": 69800,
+          "fcaPriceRmb": 57550
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-yuan-up-id-edition-order-freedom-edition-305km",
+      "brandSlug": "byd",
+      "series": "YUAN UP ID Edition（ORDER）",
+      "modelCode": "Freedom Edition(305km)",
+      "name": {
+        "en": "YUAN UP ID Edition Freedom Edition(305km)"
+      },
+      "description": {
+        "en": "BYD YUAN UP ID Edition Freedom Edition(305km). 2 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-compact.jpg"
+      ],
+      "specs": {
+        "rangeKm": 305,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 8938,
+        "currency": "USD",
+        "displayNote": "FCA from ¥64,800 · Guide ¥78,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Warm White",
+          "interior": "Pink",
+          "guidePriceRmb": 78800,
+          "fcaPriceRmb": 64800
+        },
+        {
+          "exterior": "Warm White",
+          "interior": "Blue",
+          "guidePriceRmb": 78800,
+          "fcaPriceRmb": 64800
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-yuan-up-id-edition-order-301kmnavigator-plus-edition",
+      "brandSlug": "byd",
+      "series": "YUAN UP ID Edition（ORDER）",
+      "modelCode": "301KMNavigator Plus Edition",
+      "name": {
+        "en": "YUAN UP ID Edition 301KMNavigator Plus Edition"
+      },
+      "description": {
+        "en": "BYD YUAN UP ID Edition 301KMNavigator Plus Edition. 5 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-compact.jpg"
+      ],
+      "specs": {
+        "rangeKm": 301,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 9049,
+        "currency": "USD",
+        "displayNote": "FCA from ¥65,607 · Guide ¥74,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "Pleasure White",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 74800,
+          "fcaPriceRmb": 65607
+        },
+        {
+          "exterior": "Bold Gray",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 74800,
+          "fcaPriceRmb": 65607
+        },
+        {
+          "exterior": "Relax Green",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 74800,
+          "fcaPriceRmb": 65607
+        },
+        {
+          "exterior": "Leisure Purple",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 74800,
+          "fcaPriceRmb": 65607
+        },
+        {
+          "exterior": "Dynamic Beige",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 74800,
+          "fcaPriceRmb": 65607
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-yuan-up-id-edition-order-401k-active-edition",
+      "brandSlug": "byd",
+      "series": "YUAN UP ID Edition（ORDER）",
+      "modelCode": "401K Active Edition",
+      "name": {
+        "en": "YUAN UP ID Edition 401K Active Edition"
+      },
+      "description": {
+        "en": "BYD YUAN UP ID Edition 401K Active Edition. 5 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-compact.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 11047,
+        "currency": "USD",
+        "displayNote": "FCA from ¥80,090 · Guide ¥99,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "Pleasure White",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 99800,
+          "fcaPriceRmb": 80090
+        },
+        {
+          "exterior": "Bold Gray",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 99800,
+          "fcaPriceRmb": 80090
+        },
+        {
+          "exterior": "Relax Green",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 99800,
+          "fcaPriceRmb": 80090
+        },
+        {
+          "exterior": "Leisure Purple",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 99800,
+          "fcaPriceRmb": 80090
+        },
+        {
+          "exterior": "Dynamic Beige",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 99800,
+          "fcaPriceRmb": 80090
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-tang-l-dm-order-401km-leading-edition",
+      "brandSlug": "byd",
+      "series": "TANG L DM（ORDER）",
+      "modelCode": "401KM Leading Edition",
+      "name": {
+        "en": "TANG L DM 401KM Leading Edition"
+      },
+      "description": {
+        "en": "BYD TANG L DM 401KM Leading Edition. 5 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-tang.jpg"
+      ],
+      "specs": {
+        "rangeKm": 401,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 12275,
+        "currency": "USD",
+        "displayNote": "FCA from ¥88,995 · Guide ¥109,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "Pleasure White",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 109800,
+          "fcaPriceRmb": 88995
+        },
+        {
+          "exterior": "Bold Gray",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 109800,
+          "fcaPriceRmb": 88995
+        },
+        {
+          "exterior": "Relax Green",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 109800,
+          "fcaPriceRmb": 88995
+        },
+        {
+          "exterior": "Leisure Purple",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 109800,
+          "fcaPriceRmb": 88995
+        },
+        {
+          "exterior": "Dynamic Beige",
+          "interior": "Cool Beige Two-tone",
+          "guidePriceRmb": 109800,
+          "fcaPriceRmb": 88995
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-tang-l-dm-order-200km-4wd-lidar-flagship-edition-7-seater",
+      "brandSlug": "byd",
+      "series": "TANG L DM（ORDER）",
+      "modelCode": "200KM 4WD LiDAR Flagship Edition (7-Seater)",
+      "name": {
+        "en": "TANG L DM 200KM 4WD LiDAR Flagship Edition (7-Seater)"
+      },
+      "description": {
+        "en": "BYD TANG L DM 200KM 4WD LiDAR Flagship Edition (7-Seater). 5 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-tang.jpg"
+      ],
+      "specs": {
+        "rangeKm": 200,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 28228,
+        "currency": "USD",
+        "displayNote": "FCA from ¥204,650 · Guide ¥249,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "Mystic Armor Black",
+          "interior": "Rosy Glow Red",
+          "guidePriceRmb": 249800,
+          "fcaPriceRmb": 204650
+        },
+        {
+          "exterior": "nk Bamboo Green",
+          "interior": "Rosy Glow Red",
+          "guidePriceRmb": 249800,
+          "fcaPriceRmb": 204650
+        },
+        {
+          "exterior": "Starry Gray",
+          "interior": "Rosy Glow Red",
+          "guidePriceRmb": 249800,
+          "fcaPriceRmb": 204650
+        },
+        {
+          "exterior": "Fluorite White",
+          "interior": "Rosy Glow Red",
+          "guidePriceRmb": 249800,
+          "fcaPriceRmb": 204650
+        },
+        {
+          "exterior": "Olive Green",
+          "interior": "Rosy Glow Red",
+          "guidePriceRmb": 249800,
+          "fcaPriceRmb": 204650
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2nd-gen-yuan-up-id-edition-215km-lidar-flagship-edition-7-seater",
+      "brandSlug": "byd",
+      "series": "2nd Gen YUAN UP ID Edition",
+      "modelCode": "215KM LiDAR Flagship Edition (7-Seater)",
+      "name": {
+        "en": "2nd Gen YUAN UP ID Edition 215KM LiDAR Flagship Edition (7-Seater)"
+      },
+      "description": {
+        "en": "BYD 2nd Gen YUAN UP ID Edition 215KM LiDAR Flagship Edition (7-Seater). 5 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-compact.jpg"
+      ],
+      "specs": {
+        "rangeKm": 215,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 25772,
+        "currency": "USD",
+        "displayNote": "FCA from ¥186,850 · Guide ¥229,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "Mystic Armor Black",
+          "interior": "Rosy Glow Red",
+          "guidePriceRmb": 229800,
+          "fcaPriceRmb": 186850
+        },
+        {
+          "exterior": "nk Bamboo Green",
+          "interior": "Rosy Glow Red",
+          "guidePriceRmb": 229800,
+          "fcaPriceRmb": 186850
+        },
+        {
+          "exterior": "Starry Gray",
+          "interior": "Rosy Glow Red",
+          "guidePriceRmb": 229800,
+          "fcaPriceRmb": 186850
+        },
+        {
+          "exterior": "Fluorite White",
+          "interior": "Rosy Glow Red",
+          "guidePriceRmb": 229800,
+          "fcaPriceRmb": 186850
+        },
+        {
+          "exterior": "Olive Green",
+          "interior": "Rosy Glow Red",
+          "guidePriceRmb": 229800,
+          "fcaPriceRmb": 186850
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-destroyer-05dmi-order-2026p-510km-beyond",
+      "brandSlug": "byd",
+      "series": "Destroyer 05DMI（ORDER 2026P）",
+      "modelCode": "510KM Beyond",
+      "name": {
+        "en": "Destroyer 05DMI 510KM Beyond"
+      },
+      "description": {
+        "en": "BYD Destroyer 05DMI 510KM Beyond. 4 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 510,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 15552,
+        "currency": "USD",
+        "displayNote": "FCA from ¥112,750 · Guide ¥135,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Ski White",
+          "interior": "Luxury Beige Two-tone",
+          "guidePriceRmb": 135800,
+          "fcaPriceRmb": 112750
+        },
+        {
+          "exterior": "Ski White",
+          "interior": "Dusk Cloud Gray",
+          "guidePriceRmb": 135800,
+          "fcaPriceRmb": 112750
+        },
+        {
+          "exterior": "Climb Gray",
+          "interior": "Luxury Beige Two-tone",
+          "guidePriceRmb": 135800,
+          "fcaPriceRmb": 112750
+        },
+        {
+          "exterior": "Climb Gray",
+          "interior": "Dusk Cloud Gray",
+          "guidePriceRmb": 135800,
+          "fcaPriceRmb": 112750
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-destroyer-05dmi-order-2026p-55km-cruise-edition",
+      "brandSlug": "byd",
+      "series": "Destroyer 05DMI（ORDER 2026P）",
+      "modelCode": "55KM Cruise Edition",
+      "name": {
+        "en": "Destroyer 05DMI 55KM Cruise Edition"
+      },
+      "description": {
+        "en": "BYD Destroyer 05DMI 55KM Cruise Edition. 3 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 8905,
+        "currency": "USD",
+        "displayNote": "FCA from ¥64,563 · Guide ¥101,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "Snowland White",
+          "interior": "Black & Gray",
+          "guidePriceRmb": 101800,
+          "fcaPriceRmb": 64563
+        },
+        {
+          "exterior": "Time Gray",
+          "interior": "Black & Gray",
+          "guidePriceRmb": 101800,
+          "fcaPriceRmb": 64563
+        },
+        {
+          "exterior": "Demon Black",
+          "interior": "Black & Gray",
+          "guidePriceRmb": 101800,
+          "fcaPriceRmb": 64563
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-e5-2026p-120km-cruise-edition",
+      "brandSlug": "byd",
+      "series": "E5（2026P）",
+      "modelCode": "120KM Cruise Edition",
+      "name": {
+        "en": "E5 120KM Cruise Edition"
+      },
+      "description": {
+        "en": "BYD E5 120KM Cruise Edition. 3 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 120,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 11149,
+        "currency": "USD",
+        "displayNote": "FCA from ¥80,829 · Guide ¥121,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "Snowland White",
+          "interior": "Black & Gray",
+          "guidePriceRmb": 121800,
+          "fcaPriceRmb": 80829
+        },
+        {
+          "exterior": "Time Gray",
+          "interior": "Black & Gray",
+          "guidePriceRmb": 121800,
+          "fcaPriceRmb": 80829
+        },
+        {
+          "exterior": "Demon Black",
+          "interior": "Black & Gray",
+          "guidePriceRmb": 121800,
+          "fcaPriceRmb": 80829
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-e9-2026p-530-comfort-enjoy-edition",
+      "brandSlug": "byd",
+      "series": "E9（2026P）",
+      "modelCode": "530 Comfort Enjoy Edition",
+      "name": {
+        "en": "E9 530 Comfort Enjoy Edition"
+      },
+      "description": {
+        "en": "BYD E9 530 Comfort Enjoy Edition. 2 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 11187,
+        "currency": "USD",
+        "displayNote": "FCA from ¥81,106 · Guide ¥95,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Space Time White",
+          "interior": "Black",
+          "guidePriceRmb": 95800,
+          "fcaPriceRmb": 81106
+        },
+        {
+          "exterior": "Galaxy Gray",
+          "interior": "Black",
+          "guidePriceRmb": 95800,
+          "fcaPriceRmb": 81106
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2nd-gen-qin-plus-ev-id-edition-order-535-luxury",
+      "brandSlug": "byd",
+      "series": "2nd Gen QIN PLUS EV ID Edition（ORDER)",
+      "modelCode": "535 LUXURY",
+      "name": {
+        "en": "2nd Gen QIN PLUS EV ID Edition（ORDER) 535 LUXURY"
+      },
+      "description": {
+        "en": "BYD 2nd Gen QIN PLUS EV ID Edition（ORDER) 535 LUXURY. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-qin.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 16809,
+        "currency": "USD",
+        "displayNote": "FCA from ¥121,867 · Guide ¥151,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black",
+          "interior": "Brown",
+          "guidePriceRmb": 151800,
+          "fcaPriceRmb": 121867
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026model-05dm-i-order-510km-leading-edition",
+      "brandSlug": "byd",
+      "series": "2026MODEL 05DM-i（ORDER)",
+      "modelCode": "510KM Leading Edition",
+      "name": {
+        "en": "2026MODEL 05DM-i（ORDER) 510KM Leading Edition"
+      },
+      "description": {
+        "en": "BYD 2026MODEL 05DM-i（ORDER) 510KM Leading Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 510,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 13407,
+        "currency": "USD",
+        "displayNote": "FCA from ¥97,203 · Guide ¥119,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 119800,
+          "fcaPriceRmb": 97203
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026model-05dm-i-order-128k-luxury-edition",
+      "brandSlug": "byd",
+      "series": "2026MODEL 05DM-i（ORDER)",
+      "modelCode": "128K LUXURY  Edition",
+      "name": {
+        "en": "2026MODEL 05DM-i（ORDER) 128K LUXURY  Edition"
+      },
+      "description": {
+        "en": "BYD 2026MODEL 05DM-i（ORDER) 128K LUXURY  Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 9717,
+        "currency": "USD",
+        "displayNote": "FCA from ¥70,446 · Guide ¥79,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 79800,
+          "fcaPriceRmb": 70446
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-seal-06dm-i-order-210km-noble-edition",
+      "brandSlug": "byd",
+      "series": "SEAL 06DM-i（ORDER)",
+      "modelCode": "210KM-Noble Edition",
+      "name": {
+        "en": "SEAL 06DM-i（ORDER) 210KM-Noble Edition"
+      },
+      "description": {
+        "en": "BYD SEAL 06DM-i（ORDER) 210KM-Noble Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-seal.jpg"
+      ],
+      "specs": {
+        "rangeKm": 210,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 10877,
+        "currency": "USD",
+        "displayNote": "FCA from ¥78,859 · Guide ¥89,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 89800,
+          "fcaPriceRmb": 78859
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-seal-06dm-i-order-210km-exclusive-edition",
+      "brandSlug": "byd",
+      "series": "SEAL 06DM-i（ORDER)",
+      "modelCode": "210KM Exclusive Edition",
+      "name": {
+        "en": "SEAL 06DM-i（ORDER) 210KM Exclusive Edition"
+      },
+      "description": {
+        "en": "BYD SEAL 06DM-i（ORDER) 210KM Exclusive Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-seal.jpg"
+      ],
+      "specs": {
+        "rangeKm": 210,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 13206,
+        "currency": "USD",
+        "displayNote": "FCA from ¥95,747 · Guide ¥116,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 116800,
+          "fcaPriceRmb": 95747
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-model-qin-l-dm-i-order-210km-flagship-edition",
+      "brandSlug": "byd",
+      "series": "2026 MODEL QIN L DM-i（ORDER)",
+      "modelCode": "210KM Flagship Edition",
+      "name": {
+        "en": "2026 MODEL QIN L DM-i（ORDER) 210KM Flagship Edition"
+      },
+      "description": {
+        "en": "BYD 2026 MODEL QIN L DM-i（ORDER) 210KM Flagship Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-qin.jpg"
+      ],
+      "specs": {
+        "rangeKm": 210,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 14330,
+        "currency": "USD",
+        "displayNote": "FCA from ¥103,889 · Guide ¥126,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 126800,
+          "fcaPriceRmb": 103889
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-model-qin-l-dm-i-order-128km-leading-edition",
+      "brandSlug": "byd",
+      "series": "2026 MODEL QIN L DM-i（ORDER)",
+      "modelCode": "128KM Leading Edition",
+      "name": {
+        "en": "2026 MODEL QIN L DM-i（ORDER) 128KM Leading Edition"
+      },
+      "description": {
+        "en": "BYD 2026 MODEL QIN L DM-i（ORDER) 128KM Leading Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-qin.jpg"
+      ],
+      "specs": {
+        "rangeKm": 128,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 12467,
+        "currency": "USD",
+        "displayNote": "FCA from ¥90,384 · Guide ¥106,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 106800,
+          "fcaPriceRmb": 90384
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-model-qin-plus-dm-i-order-210km-beyond-edition",
+      "brandSlug": "byd",
+      "series": "2026 MODEL QIN PLUS DM-i（ORDER)",
+      "modelCode": "210KM Beyond Edition",
+      "name": {
+        "en": "2026 MODEL QIN PLUS DM-i（ORDER) 210KM Beyond Edition"
+      },
+      "description": {
+        "en": "BYD 2026 MODEL QIN PLUS DM-i（ORDER) 210KM Beyond Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-qin.jpg"
+      ],
+      "specs": {
+        "rangeKm": 210,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 13614,
+        "currency": "USD",
+        "displayNote": "FCA from ¥98,703 · Guide ¥116,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 116800,
+          "fcaPriceRmb": 98703
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-model-qin-plus-dm-i-order-128km-progressive-edition",
+      "brandSlug": "byd",
+      "series": "2026 MODEL QIN PLUS DM-i（ORDER)",
+      "modelCode": "128KM Progressive Edition",
+      "name": {
+        "en": "2026 MODEL QIN PLUS DM-i（ORDER) 128KM Progressive Edition"
+      },
+      "description": {
+        "en": "BYD 2026 MODEL QIN PLUS DM-i（ORDER) 128KM Progressive Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-qin.jpg"
+      ],
+      "specs": {
+        "rangeKm": 128,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 9183,
+        "currency": "USD",
+        "displayNote": "FCA from ¥66,579 · Guide ¥79,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 79800,
+          "fcaPriceRmb": 66579
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-model-song-pro-dm-i-order-210km-progressive-edition",
+      "brandSlug": "byd",
+      "series": "2026 MODEL SONG PRO DM-i（ORDER)",
+      "modelCode": "210KM Progressive Edition",
+      "name": {
+        "en": "2026 MODEL SONG PRO DM-i（ORDER) 210KM Progressive Edition"
+      },
+      "description": {
+        "en": "BYD 2026 MODEL SONG PRO DM-i（ORDER) 210KM Progressive Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-song.jpg"
+      ],
+      "specs": {
+        "rangeKm": 210,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 10325,
+        "currency": "USD",
+        "displayNote": "FCA from ¥74,853 · Guide ¥89,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 89800,
+          "fcaPriceRmb": 74853
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-tang-dm-i-order-133km-progressive-edition",
+      "brandSlug": "byd",
+      "series": "TANG DM-i（ORDER)",
+      "modelCode": "133KM Progressive Edition",
+      "name": {
+        "en": "TANG DM-i（ORDER) 133KM Progressive Edition"
+      },
+      "description": {
+        "en": "BYD TANG DM-i（ORDER) 133KM Progressive Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-tang.jpg"
+      ],
+      "specs": {
+        "rangeKm": 133,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 12052,
+        "currency": "USD",
+        "displayNote": "FCA from ¥87,376 · Guide ¥102,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 102800,
+          "fcaPriceRmb": 87376
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-tang-dm-i-order-175km-noble-edition",
+      "brandSlug": "byd",
+      "series": "TANG DM-i（ORDER)",
+      "modelCode": "175KM Noble Edition",
+      "name": {
+        "en": "TANG DM-i（ORDER) 175KM Noble Edition"
+      },
+      "description": {
+        "en": "BYD TANG DM-i（ORDER) 175KM Noble Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-tang.jpg"
+      ],
+      "specs": {
+        "rangeKm": 175,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 20315,
+        "currency": "USD",
+        "displayNote": "FCA from ¥147,283 · Guide ¥179,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 179800,
+          "fcaPriceRmb": 147283
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-tang-dm-i-order-175km-honor-edition",
+      "brandSlug": "byd",
+      "series": "TANG DM-i（ORDER)",
+      "modelCode": "175KM Honor Edition",
+      "name": {
+        "en": "TANG DM-i（ORDER) 175KM Honor Edition"
+      },
+      "description": {
+        "en": "BYD TANG DM-i（ORDER) 175KM Honor Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-tang.jpg"
+      ],
+      "specs": {
+        "rangeKm": 175,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 21487,
+        "currency": "USD",
+        "displayNote": "FCA from ¥155,778 · Guide ¥189,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 189800,
+          "fcaPriceRmb": 155778
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-han-dm-i-order-175km-lidar-flagship-version",
+      "brandSlug": "byd",
+      "series": "HAN DM-i（ORDER)",
+      "modelCode": "175KM LiDAR Flagship Version",
+      "name": {
+        "en": "HAN DM-i（ORDER) 175KM LiDAR Flagship Version"
+      },
+      "description": {
+        "en": "BYD HAN DM-i（ORDER) 175KM LiDAR Flagship Version. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-han.jpg"
+      ],
+      "specs": {
+        "rangeKm": 175,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 22723,
+        "currency": "USD",
+        "displayNote": "FCA from ¥164,743 · Guide ¥199,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 199800,
+          "fcaPriceRmb": 164743
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-sealion07ev-order-245km-noble-edition",
+      "brandSlug": "byd",
+      "series": "SEALION07EV（ORDER)",
+      "modelCode": "245KM Noble Edition",
+      "name": {
+        "en": "SEALION07EV（ORDER) 245KM Noble Edition"
+      },
+      "description": {
+        "en": "BYD SEALION07EV（ORDER) 245KM Noble Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-sealion.jpg"
+      ],
+      "specs": {
+        "rangeKm": 245,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 20591,
+        "currency": "USD",
+        "displayNote": "FCA from ¥149,287 · Guide ¥179,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 179800,
+          "fcaPriceRmb": 149287
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-sealion07ev-order-550-smart-pilot-edition",
+      "brandSlug": "byd",
+      "series": "SEALION07EV（ORDER)",
+      "modelCode": "550 Smart Pilot Edition",
+      "name": {
+        "en": "SEALION07EV（ORDER) 550 Smart Pilot Edition"
+      },
+      "description": {
+        "en": "BYD SEALION07EV（ORDER) 550 Smart Pilot Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-sealion.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 21432,
+        "currency": "USD",
+        "displayNote": "FCA from ¥155,380 · Guide ¥189,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 189800,
+          "fcaPriceRmb": 155380
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-seagull-id-edition-610-smart-pilot-edition",
+      "brandSlug": "byd",
+      "series": "SEAGULL ID Edition",
+      "modelCode": "610 Smart Pilot Edition",
+      "name": {
+        "en": "SEAGULL ID Edition 610 Smart Pilot Edition"
+      },
+      "description": {
+        "en": "BYD SEAGULL ID Edition 610 Smart Pilot Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 22790,
+        "currency": "USD",
+        "displayNote": "FCA from ¥165,230 · Guide ¥199,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 199800,
+          "fcaPriceRmb": 165230
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-song-lev-id-edition-order-comfort-edition",
+      "brandSlug": "byd",
+      "series": "SONG LEV ID Edition （ORDER)",
+      "modelCode": "Comfort Edition",
+      "name": {
+        "en": "SONG LEV ID Edition （ORDER) Comfort Edition"
+      },
+      "description": {
+        "en": "BYD SONG LEV ID Edition （ORDER) Comfort Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-song.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 8938,
+        "currency": "USD",
+        "displayNote": "FCA from ¥64,800 · Guide ¥78,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 78800,
+          "fcaPriceRmb": 64800
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-song-lev-id-edition-order-550km-excellence-edition",
+      "brandSlug": "byd",
+      "series": "SONG LEV ID Edition （ORDER)",
+      "modelCode": "550KM Excellence Edition",
+      "name": {
+        "en": "SONG LEV ID Edition （ORDER) 550KM Excellence Edition"
+      },
+      "description": {
+        "en": "BYD SONG LEV ID Edition （ORDER) 550KM Excellence Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-song.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 22610,
+        "currency": "USD",
+        "displayNote": "FCA from ¥163,924 · Guide ¥189,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 189800,
+          "fcaPriceRmb": 163924
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-song-lev-id-edition-order-662km-beyond-edition",
+      "brandSlug": "byd",
+      "series": "SONG LEV ID Edition （ORDER)",
+      "modelCode": "662KM Beyond Edition",
+      "name": {
+        "en": "SONG LEV ID Edition （ORDER) 662KM Beyond Edition"
+      },
+      "description": {
+        "en": "BYD SONG LEV ID Edition （ORDER) 662KM Beyond Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-song.jpg"
+      ],
+      "specs": {
+        "rangeKm": 662,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 23709,
+        "currency": "USD",
+        "displayNote": "FCA from ¥171,889 · Guide ¥199,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 199800,
+          "fcaPriceRmb": 171889
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-model-qin-l-dm-i-order-662km-excellence-edition-with-lidar",
+      "brandSlug": "byd",
+      "series": "2026 MODEL QIN L DM-i（ORDER)",
+      "modelCode": "662KM Excellence Edition with LiDAR",
+      "name": {
+        "en": "2026 MODEL QIN L DM-i（ORDER) 662KM Excellence Edition with LiDAR"
+      },
+      "description": {
+        "en": "BYD 2026 MODEL QIN L DM-i（ORDER) 662KM Excellence Edition with LiDAR. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-qin.jpg"
+      ],
+      "specs": {
+        "rangeKm": 662,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 27381,
+        "currency": "USD",
+        "displayNote": "FCA from ¥198,513 · Guide ¥225,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 225800,
+          "fcaPriceRmb": 198513
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-modelsong-pro-dm-i-order-210km-yunlian-edition",
+      "brandSlug": "byd",
+      "series": "2026 MODELSONG PRO DM-i（ORDER)",
+      "modelCode": "210KM Yunlian Edition",
+      "name": {
+        "en": "2026 MODELSONG PRO DM-i（ORDER) 210KM Yunlian Edition"
+      },
+      "description": {
+        "en": "BYD 2026 MODELSONG PRO DM-i（ORDER) 210KM Yunlian Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-song.jpg"
+      ],
+      "specs": {
+        "rangeKm": 210,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 14737,
+        "currency": "USD",
+        "displayNote": "FCA from ¥106,845 · Guide ¥126,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 126800,
+          "fcaPriceRmb": 106845
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-modelsong-pro-dm-i-order-133km-beyond-edition",
+      "brandSlug": "byd",
+      "series": "2026 MODELSONG PRO DM-i（ORDER)",
+      "modelCode": "133KM Beyond Edition",
+      "name": {
+        "en": "2026 MODELSONG PRO DM-i（ORDER) 133KM Beyond Edition"
+      },
+      "description": {
+        "en": "BYD 2026 MODELSONG PRO DM-i（ORDER) 133KM Beyond Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-song.jpg"
+      ],
+      "specs": {
+        "rangeKm": 133,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 13211,
+        "currency": "USD",
+        "displayNote": "FCA from ¥95,783 · Guide ¥112,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 112800,
+          "fcaPriceRmb": 95783
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-han-dm-i-id-edition-order-220km-beyond-edition",
+      "brandSlug": "byd",
+      "series": "HAN DM-i ID Edition （ORDER)",
+      "modelCode": "220KM Beyond Edition",
+      "name": {
+        "en": "HAN DM-i ID Edition （ORDER) 220KM Beyond Edition"
+      },
+      "description": {
+        "en": "BYD HAN DM-i ID Edition （ORDER) 220KM Beyond Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-han.jpg"
+      ],
+      "specs": {
+        "rangeKm": 220,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 14371,
+        "currency": "USD",
+        "displayNote": "FCA from ¥104,190 · Guide ¥122,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 122800,
+          "fcaPriceRmb": 104190
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-model-xia-order-245km-lidar-flagship-version",
+      "brandSlug": "byd",
+      "series": "2026 MODEL XIA （ORDER)",
+      "modelCode": "245KM LiDAR Flagship Version",
+      "name": {
+        "en": "2026 MODEL XIA （ORDER) 245KM LiDAR Flagship Version"
+      },
+      "description": {
+        "en": "BYD 2026 MODEL XIA （ORDER) 245KM LiDAR Flagship Version. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 245,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 22995,
+        "currency": "USD",
+        "displayNote": "FCA from ¥166,716 · Guide ¥199,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 199800,
+          "fcaPriceRmb": 166716
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-model-xia-order-218km-beyond-edition",
+      "brandSlug": "byd",
+      "series": "2026 MODEL XIA （ORDER)",
+      "modelCode": "218KM Beyond Edition",
+      "name": {
+        "en": "2026 MODEL XIA （ORDER) 218KM Beyond Edition"
+      },
+      "description": {
+        "en": "BYD 2026 MODEL XIA （ORDER) 218KM Beyond Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 218,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 28788,
+        "currency": "USD",
+        "displayNote": "FCA from ¥208,716 · Guide ¥246,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 246800,
+          "fcaPriceRmb": 208716
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-han-lev-order-218km-excellence-edition",
+      "brandSlug": "byd",
+      "series": "HAN LEV（ORDER)",
+      "modelCode": "218KM Excellence Edition",
+      "name": {
+        "en": "HAN LEV（ORDER) 218KM Excellence Edition"
+      },
+      "description": {
+        "en": "BYD HAN LEV（ORDER) 218KM Excellence Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-han.jpg"
+      ],
+      "specs": {
+        "rangeKm": 218,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 31401,
+        "currency": "USD",
+        "displayNote": "FCA from ¥227,654 · Guide ¥269,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 269800,
+          "fcaPriceRmb": 227654
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-han-lev-order-701km-lidar-exclusive-edition",
+      "brandSlug": "byd",
+      "series": "HAN LEV（ORDER)",
+      "modelCode": "701KM LiDAR Exclusive Edition",
+      "name": {
+        "en": "HAN LEV（ORDER) 701KM LiDAR Exclusive Edition"
+      },
+      "description": {
+        "en": "BYD HAN LEV（ORDER) 701KM LiDAR Exclusive Edition. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-han.jpg"
+      ],
+      "specs": {
+        "rangeKm": 701,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 24602,
+        "currency": "USD",
+        "displayNote": "FCA from ¥178,367 · Guide ¥219,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 219800,
+          "fcaPriceRmb": 178367
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-han-ev-order-701km-lidar-flagship-version",
+      "brandSlug": "byd",
+      "series": "HAN EV（ORDER)",
+      "modelCode": "701KM LiDAR Flagship Version",
+      "name": {
+        "en": "HAN EV（ORDER) 701KM LiDAR Flagship Version"
+      },
+      "description": {
+        "en": "BYD HAN EV（ORDER) 701KM LiDAR Flagship Version. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-han.jpg"
+      ],
+      "specs": {
+        "rangeKm": 701,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 26644,
+        "currency": "USD",
+        "displayNote": "FCA from ¥193,172 · Guide ¥239,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 239800,
+          "fcaPriceRmb": 193172
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-han-ev-order-635km-flagship-version",
+      "brandSlug": "byd",
+      "series": "HAN EV（ORDER)",
+      "modelCode": "635KM Flagship Version",
+      "name": {
+        "en": "HAN EV（ORDER) 635KM Flagship Version"
+      },
+      "description": {
+        "en": "BYD HAN EV（ORDER) 635KM Flagship Version. 1 exterior/interior combinations available. Pricing indicative — contact for current FX and delivery."
+      },
+      "images": [
+        "/images/vehicles/byd-han.jpg"
+      ],
+      "specs": {
+        "rangeKm": 635,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 21578,
+        "currency": "USD",
+        "displayNote": "FCA from ¥156,442 · Guide ¥183,800"
+      },
+      "availability": "pre_order",
+      "colors": [
+        {
+          "exterior": "all color",
+          "interior": "all color",
+          "guidePriceRmb": 183800,
+          "fcaPriceRmb": 156442
+        }
+      ],
+      "source": "Alice BYD price list 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "lynk-co-2026-lynk-co-900-1-5t-ultra-awd",
+      "brandSlug": "lynk-co",
+      "series": "2026 Lynk &Co 900",
+      "modelCode": "1.5T Ultra AWD",
+      "name": {
+        "en": "2026 Lynk &Co 900 1.5T Ultra AWD"
+      },
+      "description": {
+        "en": "2026 Lynk &Co 900 — 1.5T Ultra AWD. Colors: Black/Blue. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/lynk-900.jpg"
+      ],
+      "specs": {
+        "rangeKm": 200,
+        "batteryKwh": 40,
+        "powerKw": 180,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 42500,
+        "currency": "USD",
+        "displayNote": "List USD $42,500"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Black/Blue",
+          "interior": "Black/Blue"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "lynk-co-2026-lynk-co-900-2-0t-ultra-awd",
+      "brandSlug": "lynk-co",
+      "series": "2026 Lynk &Co 900",
+      "modelCode": "2.0T Ultra AWD",
+      "name": {
+        "en": "2026 Lynk &Co 900 2.0T Ultra AWD"
+      },
+      "description": {
+        "en": "2026 Lynk &Co 900 — 2.0T Ultra AWD. Colors: Black/Blue. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/lynk-900.jpg"
+      ],
+      "specs": {
+        "rangeKm": 200,
+        "batteryKwh": 40,
+        "powerKw": 250,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 46200,
+        "currency": "USD",
+        "displayNote": "List USD $46,200"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Black/Blue",
+          "interior": "Black/Blue"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "lynk-co-2026-lynk-co-900-2-0t-explorer-awd",
+      "brandSlug": "lynk-co",
+      "series": "2026 Lynk &Co 900",
+      "modelCode": "2.0T Explorer AWD",
+      "name": {
+        "en": "2026 Lynk &Co 900 2.0T Explorer AWD"
+      },
+      "description": {
+        "en": "2026 Lynk &Co 900 — 2.0T Explorer AWD. Colors: Black/Blue/White. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/lynk-900.jpg"
+      ],
+      "specs": {
+        "rangeKm": 200,
+        "batteryKwh": 40,
+        "powerKw": 250,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 52400,
+        "currency": "USD",
+        "displayNote": "List USD $52,400"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Black/Blue/White",
+          "interior": "Black/Blue/White"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-2026-zeekr9x-ultra-70kwh",
+      "brandSlug": "zeekr",
+      "series": "2026 Zeekr9x",
+      "modelCode": "Ultra 70kwh",
+      "name": {
+        "en": "2026 Zeekr9x Ultra 70kwh"
+      },
+      "description": {
+        "en": "2026 Zeekr9x — Ultra 70kwh. Colors: black white/brown/blue. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 70,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 83000,
+        "currency": "USD",
+        "displayNote": "List USD $83,000"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "black white/brown/blue",
+          "interior": "black white/brown/blue"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-2026-zeekr9x-hyper",
+      "brandSlug": "zeekr",
+      "series": "2026 Zeekr9x",
+      "modelCode": "Hyper",
+      "name": {
+        "en": "2026 Zeekr9x Hyper"
+      },
+      "description": {
+        "en": "2026 Zeekr9x — Hyper. Colors: black/blue. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 400,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 87000,
+        "currency": "USD",
+        "displayNote": "List USD $87,000"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "black/blue",
+          "interior": "black/blue"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-2026-zeekr9x-obsidianblackedition",
+      "brandSlug": "zeekr",
+      "series": "2026 Zeekr9x",
+      "modelCode": "ObsidianBlackEdition",
+      "name": {
+        "en": "2026 Zeekr9x ObsidianBlackEdition"
+      },
+      "description": {
+        "en": "2026 Zeekr9x — ObsidianBlackEdition. Colors: black. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 91000,
+        "currency": "USD",
+        "displayNote": "List USD $91,000"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "black",
+          "interior": "black"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-2026zeekr-8x-max",
+      "brandSlug": "zeekr",
+      "series": "2026Zeekr 8X",
+      "modelCode": "Max",
+      "name": {
+        "en": "2026Zeekr 8X Max"
+      },
+      "description": {
+        "en": "2026Zeekr 8X — Max.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/zeekr-8x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 63800,
+        "currency": "USD",
+        "displayNote": "List USD $63,800"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-2026zeekr-8x-ultra",
+      "brandSlug": "zeekr",
+      "series": "2026Zeekr 8X",
+      "modelCode": "Ultra",
+      "name": {
+        "en": "2026Zeekr 8X Ultra"
+      },
+      "description": {
+        "en": "2026Zeekr 8X — Ultra.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/zeekr-8x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 67000,
+        "currency": "USD",
+        "displayNote": "List USD $67,000"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-2026zeekr-8x-ultra-2",
+      "brandSlug": "zeekr",
+      "series": "2026Zeekr 8X",
+      "modelCode": "ultra+",
+      "name": {
+        "en": "2026Zeekr 8X ultra+"
+      },
+      "description": {
+        "en": "2026Zeekr 8X — ultra+.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/zeekr-8x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 73000,
+        "currency": "USD",
+        "displayNote": "List USD $73,000"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-2026zeekr-8x-shadow",
+      "brandSlug": "zeekr",
+      "series": "2026Zeekr 8X",
+      "modelCode": "Shadow",
+      "name": {
+        "en": "2026Zeekr 8X Shadow"
+      },
+      "description": {
+        "en": "2026Zeekr 8X — Shadow.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/zeekr-8x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 83000,
+        "currency": "USD",
+        "displayNote": "List USD $83,000"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-cs55-luxury-edition",
+      "brandSlug": "byd",
+      "series": "2026  cs55",
+      "modelCode": "Luxury Edition",
+      "name": {
+        "en": "2026  cs55 Luxury Edition"
+      },
+      "description": {
+        "en": "2026  cs55 — Luxury Edition.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 12300,
+        "currency": "USD",
+        "displayNote": "List USD $12,300"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-cs55-premium-edition",
+      "brandSlug": "byd",
+      "series": "2026  cs55",
+      "modelCode": "Premium Edition",
+      "name": {
+        "en": "2026  cs55 Premium Edition"
+      },
+      "description": {
+        "en": "2026  cs55 — Premium Edition.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 12500,
+        "currency": "USD",
+        "displayNote": "List USD $12,500"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-x5p-pioneer-pro",
+      "brandSlug": "byd",
+      "series": "2026 X5P",
+      "modelCode": "Pioneer PRO",
+      "name": {
+        "en": "2026 X5P Pioneer PRO"
+      },
+      "description": {
+        "en": "2026 X5P — Pioneer PRO. Colors: white/gray. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 9100,
+        "currency": "USD",
+        "displayNote": "List USD $9,100"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "white/gray",
+          "interior": "white/gray"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-x5p-beyond-pro",
+      "brandSlug": "byd",
+      "series": "2026 X5P",
+      "modelCode": "Beyond PRO",
+      "name": {
+        "en": "2026 X5P Beyond PRO"
+      },
+      "description": {
+        "en": "2026 X5P — Beyond PRO. Colors: white/gray. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 9600,
+        "currency": "USD",
+        "displayNote": "List USD $9,600"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "white/gray",
+          "interior": "white/gray"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-x5p-excellence",
+      "brandSlug": "byd",
+      "series": "2026 X5P",
+      "modelCode": "Excellence",
+      "name": {
+        "en": "2026 X5P Excellence"
+      },
+      "description": {
+        "en": "2026 X5P — Excellence. Colors: white/gray. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 10400,
+        "currency": "USD",
+        "displayNote": "List USD $10,400"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "white/gray",
+          "interior": "white/gray"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-a06-240-ultra",
+      "brandSlug": "byd",
+      "series": "2026 A06",
+      "modelCode": "240 Ultra",
+      "name": {
+        "en": "2026 A06 240 Ultra"
+      },
+      "description": {
+        "en": "2026 A06 — 240 Ultra. Colors: white. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 17300,
+        "currency": "USD",
+        "displayNote": "List USD $17,300"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "white",
+          "interior": "white"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-uniz-gasolin",
+      "brandSlug": "byd",
+      "series": "2026  uniz",
+      "modelCode": "gasolin",
+      "name": {
+        "en": "2026  uniz gasolin"
+      },
+      "description": {
+        "en": "2026  uniz — gasolin. Colors: White/Brown. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 11600,
+        "currency": "USD",
+        "displayNote": "List USD $11,600"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "White/Brown",
+          "interior": "White/Brown"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-q05-ev",
+      "brandSlug": "byd",
+      "series": "2026  Q05",
+      "modelCode": "EV",
+      "name": {
+        "en": "2026  Q05 EV"
+      },
+      "description": {
+        "en": "2026  Q05 — EV. Colors: white/gray. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 9800,
+        "currency": "USD",
+        "displayNote": "List USD $9,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "white/gray",
+          "interior": "white/gray"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-cs75plus-zhiling",
+      "brandSlug": "byd",
+      "series": "2026  CS75PLUS",
+      "modelCode": "Zhiling",
+      "name": {
+        "en": "2026  CS75PLUS Zhiling"
+      },
+      "description": {
+        "en": "2026  CS75PLUS — Zhiling.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 12600,
+        "currency": "USD",
+        "displayNote": "List USD $12,600"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-cs75plus-zhihang",
+      "brandSlug": "byd",
+      "series": "2026  CS75PLUS",
+      "modelCode": "Zhihang",
+      "name": {
+        "en": "2026  CS75PLUS Zhihang"
+      },
+      "description": {
+        "en": "2026  CS75PLUS — Zhihang.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-han.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 13300,
+        "currency": "USD",
+        "displayNote": "List USD $13,300"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-cs75plus-gasoline",
+      "brandSlug": "byd",
+      "series": "2026  CS75PLUS",
+      "modelCode": "gasoline",
+      "name": {
+        "en": "2026  CS75PLUS gasoline"
+      },
+      "description": {
+        "en": "2026  CS75PLUS — gasoline.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 14800,
+        "currency": "USD",
+        "displayNote": "List USD $14,800"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2025-geely-straship-7-emi",
+      "brandSlug": "byd",
+      "series": "2025 Geely straship 7",
+      "modelCode": "EMI",
+      "name": {
+        "en": "2025 Geely straship 7 EMI"
+      },
+      "description": {
+        "en": "2025 Geely straship 7 — EMI.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 18300,
+        "currency": "USD",
+        "displayNote": "List USD $18,300"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026geely-monjaro-2-0td-4wd",
+      "brandSlug": "byd",
+      "series": "2026Geely Monjaro",
+      "modelCode": "2.0TD 4WD",
+      "name": {
+        "en": "2026Geely Monjaro 2.0TD 4WD"
+      },
+      "description": {
+        "en": "2026Geely Monjaro — 2.0TD 4WD.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 22000,
+        "currency": "USD",
+        "displayNote": "List USD $22,000"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-rox01-6seat",
+      "brandSlug": "byd",
+      "series": "2026 Rox01",
+      "modelCode": "6seat",
+      "name": {
+        "en": "2026 Rox01 6seat"
+      },
+      "description": {
+        "en": "2026 Rox01 — 6seat. Colors: white/green/gray. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 46400,
+        "currency": "USD",
+        "displayNote": "List USD $46,400"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "white/green/gray",
+          "interior": "white/green/gray"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-rave4-hybrid",
+      "brandSlug": "byd",
+      "series": "rave4",
+      "modelCode": "hybrid",
+      "name": {
+        "en": "rave4 hybrid"
+      },
+      "description": {
+        "en": "rave4 — hybrid.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 16980000,
+        "currency": "CNY",
+        "displayNote": "¥16,980,000 RMB"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-rave4-gasoline",
+      "brandSlug": "byd",
+      "series": "rave4",
+      "modelCode": "gasoline",
+      "name": {
+        "en": "rave4 gasoline"
+      },
+      "description": {
+        "en": "rave4 — gasoline.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 25800,
+        "currency": "USD",
+        "displayNote": "List USD $25,800"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-camry-hybrid",
+      "brandSlug": "byd",
+      "series": "camry",
+      "modelCode": "hybrid",
+      "name": {
+        "en": "camry hybrid"
+      },
+      "description": {
+        "en": "camry — hybrid.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 24600,
+        "currency": "USD",
+        "displayNote": "List USD $24,600"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-avalon-hybrid",
+      "brandSlug": "byd",
+      "series": "Avalon",
+      "modelCode": "hybrid",
+      "name": {
+        "en": "Avalon hybrid"
+      },
+      "description": {
+        "en": "Avalon — hybrid. Colors: black. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 25200,
+        "currency": "USD",
+        "displayNote": "List USD $25,200"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "black",
+          "interior": "black"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s07-230-ultra-huawei-ads-se",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S07",
+      "modelCode": "230 Ultra Huawei ADS SE",
+      "name": {
+        "en": "2026 Deepal S07 230 Ultra Huawei ADS SE"
+      },
+      "description": {
+        "en": "2026 Deepal S07 — 230 Ultra Huawei ADS SE. Colors: Gray/Black. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 18900,
+        "currency": "USD",
+        "displayNote": "List USD $18,900"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Gray/Black",
+          "interior": "Gray/Black"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s07-230-ultra-huawei-ads-se-2",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S07",
+      "modelCode": "230 Ultra Huawei ADS SE",
+      "name": {
+        "en": "2026 Deepal S07 230 Ultra Huawei ADS SE"
+      },
+      "description": {
+        "en": "2026 Deepal S07 — 230 Ultra Huawei ADS SE. Colors: Gray/White/Black. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 19500,
+        "currency": "USD",
+        "displayNote": "List USD $19,500"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Gray/White/Black",
+          "interior": "Gray/White/Black"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s07-230-max-huawei-ads-se",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S07",
+      "modelCode": "230 Max Huawei ADS SE",
+      "name": {
+        "en": "2026 Deepal S07 230 Max Huawei ADS SE"
+      },
+      "description": {
+        "en": "2026 Deepal S07 — 230 Max Huawei ADS SE. Colors: Gray/Black. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 18100,
+        "currency": "USD",
+        "displayNote": "List USD $18,100"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Gray/Black",
+          "interior": "Gray/Black"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s07-230-max-huawei-ads-se-2",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S07",
+      "modelCode": "230 Max Huawei ADS SE",
+      "name": {
+        "en": "2026 Deepal S07 230 Max Huawei ADS SE"
+      },
+      "description": {
+        "en": "2026 Deepal S07 — 230 Max Huawei ADS SE.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 18400,
+        "currency": "USD",
+        "displayNote": "List USD $18,400"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s07-300-ultra-huawei-ads-se",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S07",
+      "modelCode": "300 Ultra Huawei ADS SE",
+      "name": {
+        "en": "2026 Deepal S07 300 Ultra Huawei ADS SE"
+      },
+      "description": {
+        "en": "2026 Deepal S07 — 300 Ultra Huawei ADS SE. Colors: White. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 21300,
+        "currency": "USD",
+        "displayNote": "List USD $21,300"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "White",
+          "interior": "White"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s07-215-max-huawei-ads-se",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S07",
+      "modelCode": "215 Max Huawei ADS SE",
+      "name": {
+        "en": "2026 Deepal S07 215 Max Huawei ADS SE"
+      },
+      "description": {
+        "en": "2026 Deepal S07 — 215 Max Huawei ADS SE. Colors: Gray. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 17600,
+        "currency": "USD",
+        "displayNote": "List USD $17,600"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Gray",
+          "interior": "Gray"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s07-215-max-ad-rpo",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S07",
+      "modelCode": "215 Max AD RPO",
+      "name": {
+        "en": "2026 Deepal S07 215 Max AD RPO"
+      },
+      "description": {
+        "en": "2026 Deepal S07 — 215 Max AD RPO. Colors: Black/Gray. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 17600,
+        "currency": "USD",
+        "displayNote": "List USD $17,600"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Black/Gray",
+          "interior": "Black/Gray"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-deepal-sl03-range-extender-base",
+      "brandSlug": "byd",
+      "series": "Deepal SL03",
+      "modelCode": "Range Extender Base",
+      "name": {
+        "en": "Deepal SL03 Range Extender Base"
+      },
+      "description": {
+        "en": "Deepal SL03 — Range Extender Base. Colors: Gray/Black. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 12800,
+        "currency": "USD",
+        "displayNote": "List USD $12,800"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Gray/Black",
+          "interior": "Gray/Black"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-model-s05-215max-range",
+      "brandSlug": "byd",
+      "series": "2026 model S05",
+      "modelCode": "215max range",
+      "name": {
+        "en": "2026 model S05 215max range"
+      },
+      "description": {
+        "en": "2026 model S05 — 215max range.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 15400,
+        "currency": "USD",
+        "displayNote": "List USD $15,400"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s09-max",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S09",
+      "modelCode": "MAX",
+      "name": {
+        "en": "2026 Deepal S09 MAX"
+      },
+      "description": {
+        "en": "2026 Deepal S09 — MAX.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 28900,
+        "currency": "USD",
+        "displayNote": "List USD $28,900"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s09-ultra",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S09",
+      "modelCode": "Ultra",
+      "name": {
+        "en": "2026 Deepal S09 Ultra"
+      },
+      "description": {
+        "en": "2026 Deepal S09 — Ultra.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 30900,
+        "currency": "USD",
+        "displayNote": "List USD $30,900"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s09-awd-ultra",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S09",
+      "modelCode": "AWD Ultra+",
+      "name": {
+        "en": "2026 Deepal S09 AWD Ultra+"
+      },
+      "description": {
+        "en": "2026 Deepal S09 — AWD Ultra+. Colors: Black/Gray. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 32600,
+        "currency": "USD",
+        "displayNote": "List USD $32,600"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Black/Gray",
+          "interior": "Black/Gray"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s09-4wd-ultra",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S09",
+      "modelCode": "4WD Ultra",
+      "name": {
+        "en": "2026 Deepal S09 4WD Ultra"
+      },
+      "description": {
+        "en": "2026 Deepal S09 — 4WD Ultra.  Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 35800,
+        "currency": "USD",
+        "displayNote": "List USD $35,800"
+      },
+      "availability": "in_stock",
+      "colors": [],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2026-deepal-s09-awd-ultra-high",
+      "brandSlug": "byd",
+      "series": "2026 Deepal S09",
+      "modelCode": "AWD Ultra+ High",
+      "name": {
+        "en": "2026 Deepal S09 AWD Ultra+ High"
+      },
+      "description": {
+        "en": "2026 Deepal S09 — AWD Ultra+ High. Colors: Black/Blue/Silver. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 37100,
+        "currency": "USD",
+        "displayNote": "List USD $37,100"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Black/Blue/Silver",
+          "interior": "Black/Blue/Silver"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2025-deepal-g318-awd-comfort",
+      "brandSlug": "byd",
+      "series": "2025 Deepal G318",
+      "modelCode": "AWD Comfort",
+      "name": {
+        "en": "2025 Deepal G318 AWD Comfort"
+      },
+      "description": {
+        "en": "2025 Deepal G318 — AWD Comfort. Colors: All colors. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 19900,
+        "currency": "USD",
+        "displayNote": "List USD $19,900"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "All colors",
+          "interior": "All colors"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2025-deepal-g318-awd-performance",
+      "brandSlug": "byd",
+      "series": "2025 Deepal G318",
+      "modelCode": "AWD Performance",
+      "name": {
+        "en": "2025 Deepal G318 AWD Performance"
+      },
+      "description": {
+        "en": "2025 Deepal G318 — AWD Performance. Colors: All colors. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 21300,
+        "currency": "USD",
+        "displayNote": "List USD $21,300"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "All colors",
+          "interior": "All colors"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2025-deepal-g318-awd-mountain",
+      "brandSlug": "byd",
+      "series": "2025 Deepal G318",
+      "modelCode": "AWD Mountain",
+      "name": {
+        "en": "2025 Deepal G318 AWD Mountain"
+      },
+      "description": {
+        "en": "2025 Deepal G318 — AWD Mountain. Colors: All colors. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 23300,
+        "currency": "USD",
+        "displayNote": "List USD $23,300"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "All colors",
+          "interior": "All colors"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-2025-deepal-g318-awd-extreme",
+      "brandSlug": "byd",
+      "series": "2025 Deepal G318",
+      "modelCode": "AWD Extreme",
+      "name": {
+        "en": "2025 Deepal G318 AWD Extreme"
+      },
+      "description": {
+        "en": "2025 Deepal G318 — AWD Extreme. Colors: All colors. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 27900,
+        "currency": "USD",
+        "displayNote": "List USD $27,900"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "All colors",
+          "interior": "All colors"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-prices-are-subject-to-the-day-s-quote-the-list-is-for-reference-only-and-sho",
+      "brandSlug": "byd",
+      "series": "Prices are subject to the day's quote. The list is for reference only and shows available models",
+      "modelCode": "车型",
+      "name": {
+        "en": "Prices are subject to the day's quote. The list is for reference only and shows available models 车型"
+      },
+      "description": {
+        "en": "Prices are subject to the day's quote. The list is for reference only and shows available models — 车型. Colors: 配置|指导价. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 0,
+        "currency": "CNY"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "配置|指导价",
+          "interior": "配置|指导价"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "byd-prices-are-subject-to-the-day-s-quote-the-list-is-for-reference-only-and-sho-2",
+      "brandSlug": "byd",
+      "series": "Prices are subject to the day's quote. The list is for reference only and shows available models",
+      "modelCode": "逍客",
+      "name": {
+        "en": "Prices are subject to the day's quote. The list is for reference only and shows available models 逍客"
+      },
+      "description": {
+        "en": "Prices are subject to the day's quote. The list is for reference only and shows available models — 逍客. Colors: 134900. Export pricing from supplier list."
+      },
+      "images": [
+        "/images/vehicles/byd-generic.jpg"
+      ],
+      "specs": {
+        "rangeKm": 500,
+        "batteryKwh": 70,
+        "powerKw": 200,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "sedan"
+      },
+      "price": {
+        "amount": 0,
+        "currency": "CNY"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "134900",
+          "interior": "134900"
+        }
+      ],
+      "source": "Alice Vehicle PriceList 2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-hyper-115897",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Hyper",
+      "vin": "L6T796ND5TN115897",
+      "name": {
+        "en": "Zeekr 9X Hyper"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Hyper — White exterior, White interior. Options: Mirror Wheels, Single Screen. VIN: L6T796ND5TN115897."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 400,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 87500,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Feb 26, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "White",
+          "interior": "White",
+          "priceUsd": 87500
+        }
+      ],
+      "options": [
+        "Mirror Wheels",
+        "Single Screen"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-hyper-152200",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Hyper",
+      "vin": "L6T796ND4TN152200",
+      "name": {
+        "en": "Zeekr 9X Hyper"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Hyper — Black exterior, Blue interior. Options: Mirror Wheels, Dual Screens, Tow Hook. VIN: L6T796ND4TN152200."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 400,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 89000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Apr 6, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Black",
+          "interior": "Blue",
+          "priceUsd": 89000
+        }
+      ],
+      "options": [
+        "Mirror Wheels",
+        "Dual Screens",
+        "Tow Hook"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-hyper-152399",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Hyper",
+      "vin": "L6T796ND9TN152399",
+      "name": {
+        "en": "Zeekr 9X Hyper"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Hyper — Black exterior, Blue interior. Options: Mirror Wheels, Dual Screens, Tow Hook. VIN: L6T796ND9TN152399."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 400,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 89000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Apr 10, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Black",
+          "interior": "Blue",
+          "priceUsd": 89000
+        }
+      ],
+      "options": [
+        "Mirror Wheels",
+        "Dual Screens",
+        "Tow Hook"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-hyper-146028",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Hyper",
+      "vin": "L6T796NDXTN146028",
+      "name": {
+        "en": "Zeekr 9X Hyper"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Hyper — Obsidian Black Package exterior, Blue interior. Options: Single Screen, Obsidian Black Package, Tow Hook. VIN: L6T796NDXTN146028."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 400,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 91000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Mar 31, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 91000
+        }
+      ],
+      "options": [
+        "Single Screen",
+        "Obsidian Black Package",
+        "Tow Hook"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-ultra-116535",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Ultra",
+      "vin": "L6T795ND6TN116535",
+      "name": {
+        "en": "Zeekr 9X Ultra"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Ultra — Obsidian Black Package exterior, Blue interior. Options: 70kWh, Rotating Seat, Dual Screens, Obsidian Black Package. VIN: L6T795ND6TN116535."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 83000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Feb 4, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 83000
+        }
+      ],
+      "options": [
+        "70kWh",
+        "Rotating Seat",
+        "Dual Screens",
+        "Obsidian Black Package"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-ultra-116559",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Ultra",
+      "vin": "L6T795ND9TN116559",
+      "name": {
+        "en": "Zeekr 9X Ultra"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Ultra — Obsidian Black Package exterior, Blue interior. Options: 70kWh, Rotating Seat, Dual Screens, Obsidian Black Package. VIN: L6T795ND9TN116559."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 82000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Feb 4, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 82000
+        }
+      ],
+      "options": [
+        "70kWh",
+        "Rotating Seat",
+        "Dual Screens",
+        "Obsidian Black Package"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-ultra-139448",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Ultra",
+      "vin": "L6T795ND5TN139448",
+      "name": {
+        "en": "Zeekr 9X Ultra"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Ultra — Obsidian Black Package exterior, Blue interior. Options: 70kWh, Rotating Seat, Dual Screens, Obsidian Black Package. VIN: L6T795ND5TN139448."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 82000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Mar 20, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 82000
+        }
+      ],
+      "options": [
+        "70kWh",
+        "Rotating Seat",
+        "Dual Screens",
+        "Obsidian Black Package"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-ultra-139933",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Ultra",
+      "vin": "L6T795ND1TN139933",
+      "name": {
+        "en": "Zeekr 9X Ultra"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Ultra — Obsidian Black Package exterior, Blue interior. Options: 70kWh, Rotating Seat, Dual Screens, Obsidian Black Package. VIN: L6T795ND1TN139933."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 82000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Mar 26, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 82000
+        }
+      ],
+      "options": [
+        "70kWh",
+        "Rotating Seat",
+        "Dual Screens",
+        "Obsidian Black Package"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-ultra-139736",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Ultra",
+      "vin": "L6T795NDXTN139736",
+      "name": {
+        "en": "Zeekr 9X Ultra"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Ultra — Obsidian Black Package exterior, Blue interior. Options: 70kWh, Rotating Seat, Dual Screens, Obsidian Black Package. VIN: L6T795NDXTN139736."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 82000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Mar 30, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 82000
+        }
+      ],
+      "options": [
+        "70kWh",
+        "Rotating Seat",
+        "Dual Screens",
+        "Obsidian Black Package"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-ultra-101213",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Ultra",
+      "vin": "L6T795ND8TN101213",
+      "name": {
+        "en": "Zeekr 9X Ultra"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Ultra — Obsidian Black Package exterior, Blue interior. Options: 70kWh, Rotating Seat, Dual Screens, Obsidian Black Package, Tow Hook. VIN: L6T795ND8TN101213."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 83000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Jan 19, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 83000
+        }
+      ],
+      "options": [
+        "70kWh",
+        "Rotating Seat",
+        "Dual Screens",
+        "Obsidian Black Package",
+        "Tow Hook"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-ultra-101255",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Ultra",
+      "vin": "L6T795ND2TN101255",
+      "name": {
+        "en": "Zeekr 9X Ultra"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Ultra — Obsidian Black Package exterior, Blue interior. Options: 70kWh, Rotating Seat, Dual Screens, Obsidian Black Package, Tow Hook. VIN: L6T795ND2TN101255."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 83000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Jan 16, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 83000
+        }
+      ],
+      "options": [
+        "70kWh",
+        "Rotating Seat",
+        "Dual Screens",
+        "Obsidian Black Package",
+        "Tow Hook"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-ultra-101182",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Ultra",
+      "vin": "L6T795ND1TN101182",
+      "name": {
+        "en": "Zeekr 9X Ultra"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Ultra — Obsidian Black Package exterior, Blue interior. Options: 70kWh, Rotating Seat, Dual Screens, Obsidian Black Package, Tow Hook. VIN: L6T795ND1TN101182."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 83000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Jan 16, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 83000
+        }
+      ],
+      "options": [
+        "70kWh",
+        "Rotating Seat",
+        "Dual Screens",
+        "Obsidian Black Package",
+        "Tow Hook"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-ultra-111063",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Ultra",
+      "vin": "L6T795NDXTN111063",
+      "name": {
+        "en": "Zeekr 9X Ultra"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Ultra — Obsidian Black Package exterior, Blue interior. Options: 70kWh, Rotating Seat, Dual Screens, Obsidian Black Package. VIN: L6T795NDXTN111063."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 82000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Jan 29, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 82000
+        }
+      ],
+      "options": [
+        "70kWh",
+        "Rotating Seat",
+        "Dual Screens",
+        "Obsidian Black Package"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-ultra-111241",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Ultra",
+      "vin": "L6T795ND8TN111241",
+      "name": {
+        "en": "Zeekr 9X Ultra"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Ultra — Obsidian Black Package exterior, Blue interior. Options: 70kWh, Rotating Seat, Dual Screens, Obsidian Black Package. VIN: L6T795ND8TN111241."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 82000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Jan 29, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 82000
+        }
+      ],
+      "options": [
+        "70kWh",
+        "Rotating Seat",
+        "Dual Screens",
+        "Obsidian Black Package"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-ultra-111055",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Ultra",
+      "vin": "L6T795ND0TN111055",
+      "name": {
+        "en": "Zeekr 9X Ultra"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Ultra — Obsidian Black Package exterior, Blue interior. Options: 70kWh, Rotating Seat, Dual Screens, Obsidian Black Package. VIN: L6T795ND0TN111055."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 82000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · Jan 29, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Blue",
+          "priceUsd": 82000
+        }
+      ],
+      "options": [
+        "70kWh",
+        "Rotating Seat",
+        "Dual Screens",
+        "Obsidian Black Package"
+      ],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    },
+    {
+      "slug": "zeekr-9x-9x-obsidian-edition-157931",
+      "brandSlug": "zeekr",
+      "series": "Zeekr 9X",
+      "modelCode": "9X Obsidian Edition",
+      "vin": "L6T796ND2TN157931",
+      "name": {
+        "en": "Zeekr 9X Obsidian Edition"
+      },
+      "description": {
+        "en": "Zeekr 9X 9X Obsidian Edition — Obsidian Black Package exterior, Obsidian Gold Interior interior. VIN: L6T796ND2TN157931."
+      },
+      "images": [
+        "/images/vehicles/zeekr-9x.jpg"
+      ],
+      "specs": {
+        "rangeKm": 550,
+        "batteryKwh": 100,
+        "powerKw": 300,
+        "drivetrain": "awd",
+        "seats": 5,
+        "year": 2026,
+        "bodyType": "suv"
+      },
+      "price": {
+        "amount": 91000,
+        "currency": "USD",
+        "displayNote": "EXW Horgos · May 6, 2026"
+      },
+      "availability": "in_stock",
+      "colors": [
+        {
+          "exterior": "Obsidian Black Package",
+          "interior": "Obsidian Gold Interior",
+          "priceUsd": 91000
+        }
+      ],
+      "options": [],
+      "source": "ZEEKR 9X 17.05.2026.xlsx",
+      "contact": {
+        "whatsapp": "+442071234567",
+        "phone": "+442071234567",
+        "email": "hello@magpieev.com",
+        "messageTemplate": "Hi Magpie EV, I'm interested in the {brand} {model} ({year})."
+      }
+    }
+  ],
+  "imagesUpdatedAt": "2026-05-21T13:56:24.536Z"
+}
