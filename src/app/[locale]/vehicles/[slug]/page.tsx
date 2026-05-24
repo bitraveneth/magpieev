@@ -1,12 +1,12 @@
-import { VehicleDetailBuyBox } from "@/components/vehicle-detail/vehicle-detail-buy-box";
-import { VehicleDetailColorsTable } from "@/components/vehicle-detail/vehicle-detail-colors-table";
-import { VehicleDetailDimensions } from "@/components/vehicle-detail/vehicle-detail-dimensions";
+import { VehicleDetailBuyCard } from "@/components/vehicle-detail/vehicle-detail-buy-card";
 import { VehicleDetailGallery } from "@/components/vehicle-detail/vehicle-detail-gallery";
-import { VehicleDetailOverviewPanel } from "@/components/vehicle-detail/vehicle-detail-overview-panel";
-import { VehicleDetailTabs } from "@/components/vehicle-detail/vehicle-detail-tabs";
-import { VehicleDetailTechnical } from "@/components/vehicle-detail/vehicle-detail-technical";
+import { VehicleDetailHighlights } from "@/components/vehicle-detail/vehicle-detail-highlights";
+import { VehicleDetailMobileBar } from "@/components/vehicle-detail/vehicle-detail-mobile-bar";
+import { VehicleDetailMoreSpecs } from "@/components/vehicle-detail/vehicle-detail-more-specs";
+import { VehicleDetailSpecsGrid } from "@/components/vehicle-detail/vehicle-detail-specs-grid";
 import { RelatedVehiclesRow } from "@/components/vehicle-detail/related-vehicles-row";
 import { Link } from "@/i18n/navigation";
+import { formatPrice } from "@/lib/content";
 import { getLocalized } from "@/lib/content";
 import { getBrandBySlug, getVehicleBySlug, getVehiclesByBrand } from "@/lib/vehicles";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -43,83 +43,76 @@ export default async function VehicleDetailPage({ params }: Props) {
   const name = getLocalized(vehicle.name, locale);
   const description = getLocalized(vehicle.description, locale);
   const brandName = brand ? getLocalized(brand.name, locale) : vehicle.brandSlug;
+  const priceLabel = formatPrice(vehicle.price.amount, vehicle.price.currency);
 
   const related = getVehiclesByBrand(vehicle.brandSlug)
     .filter((v) => v.slug !== vehicle.slug)
     .slice(0, 10);
 
-  const estimatedNote = t("specsDisclaimer");
-
-  const tabItems = [
-    {
-      id: "overview",
-      label: t("detailNavOverview"),
-      content: (
-        <VehicleDetailOverviewPanel vehicle={vehicle} description={description} />
-      ),
-    },
-    {
-      id: "technical",
-      label: t("detailNavTechnical"),
-      content: (
-        <VehicleDetailTechnical vehicle={vehicle} estimatedNote={estimatedNote} />
-      ),
-    },
-    {
-      id: "dimensions",
-      label: t("detailNavDimensions"),
-      content: (
-        <VehicleDetailDimensions
-          vehicle={vehicle}
-          vehicleName={name}
-          estimatedNote={estimatedNote}
-        />
-      ),
-    },
-    ...(vehicle.colors?.length
-      ? [
-          {
-            id: "colours",
-            label: t("detailNavColours"),
-            content: <VehicleDetailColorsTable colors={vehicle.colors} />,
-          },
-        ]
-      : []),
-  ];
-
   return (
-    <div className="vehicle-detail-page min-h-screen bg-background py-6 sm:py-8">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div className="vehicle-detail-page bg-zinc-100 pb-24 pt-5 sm:pb-12 sm:pt-7 lg:pb-14">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <nav
           aria-label="Breadcrumb"
-          className="mb-6 flex flex-wrap items-center gap-2 text-sm text-muted"
+          className="mb-5 flex flex-wrap items-center gap-1.5 text-sm text-zinc-500"
         >
-          <Link href="/" className="font-medium hover:text-accent">
+          <Link href="/" className="hover:text-accent">
             {tNav("home")}
           </Link>
           <ChevronRight className="h-3.5 w-3.5 opacity-40" aria-hidden />
-          <Link href="/vehicles" className="font-medium hover:text-accent">
+          <Link href="/vehicles" className="hover:text-accent">
             {tNav("vehicles")}
           </Link>
           <ChevronRight className="h-3.5 w-3.5 opacity-40" aria-hidden />
-          <span className="font-medium text-brand-navy">{name}</span>
+          <span className="truncate font-medium text-brand-navy">{name}</span>
         </nav>
 
-        <article className="overflow-hidden rounded-2xl bg-surface shadow-[var(--shadow-md)] ring-1 ring-border">
-          <div className="grid lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] xl:grid-cols-[minmax(0,1.05fr)_minmax(18rem,36rem)] lg:items-start lg:divide-x lg:divide-border">
+        <div className="grid gap-5 lg:grid-cols-2 lg:gap-6 lg:items-start">
+          <section
+            aria-label="Gallery"
+            className="overflow-hidden rounded-2xl bg-white shadow-[0_2px_24px_rgba(0,0,0,0.07)]"
+          >
             <VehicleDetailGallery images={vehicle.images} alt={name} />
-            <div className="flex flex-col bg-background/40">
-              <VehicleDetailBuyBox
-                vehicle={vehicle}
-                locale={locale}
-                brandName={brandName}
-                name={name}
-                series={vehicle.series}
-              />
-            </div>
-          </div>
-          <VehicleDetailTabs items={tabItems} />
-        </article>
+          </section>
+
+          <section
+            aria-label="Purchase"
+            className="rounded-2xl bg-white p-5 shadow-[0_2px_24px_rgba(0,0,0,0.07)] sm:p-6 lg:sticky lg:top-6"
+          >
+            <VehicleDetailBuyCard
+              vehicle={vehicle}
+              brandName={brandName}
+              name={name}
+              series={vehicle.series}
+              locale={locale}
+            />
+          </section>
+        </div>
+
+        <section className="mt-5 rounded-2xl bg-white px-5 py-6 shadow-[0_2px_24px_rgba(0,0,0,0.07)] sm:mt-6 sm:px-7 sm:py-7">
+          <VehicleDetailHighlights vehicle={vehicle} brandName={brandName} />
+        </section>
+
+        <div className="mt-8 space-y-8 sm:mt-10">
+          <section className="rounded-2xl bg-white px-5 py-6 shadow-[0_1px_12px_rgba(0,0,0,0.05)] sm:px-7 sm:py-7">
+            <h2 className="text-lg font-bold text-brand-navy">{t("detailAbout")}</h2>
+            <p className="mt-3 text-base leading-relaxed text-zinc-600">{description}</p>
+          </section>
+
+          <section className="rounded-2xl bg-white px-5 py-6 shadow-[0_1px_12px_rgba(0,0,0,0.05)] sm:px-7 sm:py-7">
+            <VehicleDetailSpecsGrid
+              vehicle={vehicle}
+              brandName={brandName}
+              name={name}
+            />
+          </section>
+
+          <VehicleDetailMoreSpecs
+            vehicle={vehicle}
+            vehicleName={name}
+            estimatedNote={t("specsDisclaimer")}
+          />
+        </div>
 
         <div className="mt-10 sm:mt-12">
           <RelatedVehiclesRow
@@ -129,6 +122,12 @@ export default async function VehicleDetailPage({ params }: Props) {
           />
         </div>
       </div>
+
+      <VehicleDetailMobileBar
+        vehicle={vehicle}
+        locale={locale}
+        priceLabel={priceLabel}
+      />
     </div>
   );
 }

@@ -1,7 +1,10 @@
-import { PageHeader } from "@/components/page-header";
-import { Link } from "@/i18n/navigation";
-import { getLocalized } from "@/lib/content";
-import { getAllBrands, getVehicleCountByBrand } from "@/lib/vehicles";
+import {
+  BrandsCatalogCta,
+  BrandsPageHeader,
+} from "@/components/brands/brands-page-header";
+import { HomeBrandCards } from "@/components/home/home-brand-cards";
+import { buildBrandCardData } from "@/lib/brand-card-data";
+import { getAllBrands, getAllVehicles } from "@/lib/vehicles";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -17,38 +20,30 @@ export default async function BrandsPage({ params }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations("brands");
   const brands = getAllBrands();
+  const cards = buildBrandCardData(brands, locale, "page");
 
   return (
-    <>
-      <PageHeader title={t("title")} subtitle={t("subtitle")} />
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {brands.map((brand) => {
-            const count = getVehicleCountByBrand(brand.slug);
-            return (
-              <Link
-                key={brand.slug}
-                href={`/brands/${brand.slug}`}
-                className="group rounded-xl border border-border bg-surface p-6 transition-all hover:-translate-y-0.5 hover:shadow-[var(--shadow-lg)]"
-              >
-                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-foreground font-display text-sm font-bold text-background">
-                  {brand.logoInitials}
-                </div>
-                <h2 className="mt-5 font-display text-xl font-semibold text-foreground group-hover:text-accent">
-                  {getLocalized(brand.name, locale)}
-                </h2>
-                <p className="mt-1 text-sm text-muted">{brand.country}</p>
-                <p className="mt-3 line-clamp-2 text-sm text-muted">
-                  {getLocalized(brand.description, locale)}
-                </p>
-                <p className="mt-5 text-sm font-semibold text-foreground">
-                  {t("vehicleCount", { count })} →
-                </p>
-              </Link>
-            );
-          })}
+    <div className="brands-page">
+      <BrandsPageHeader
+        brandCount={brands.length}
+        vehicleCount={getAllVehicles().length}
+      />
+
+      <section className="relative overflow-hidden py-10 sm:py-14 lg:py-16">
+        <div
+          className="pointer-events-none absolute left-1/2 top-0 h-96 w-[min(100%,48rem)] -translate-x-1/2 rounded-full bg-accent/[0.04] blur-3xl"
+          aria-hidden
+        />
+
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <p className="mx-auto mb-8 max-w-2xl text-center text-sm leading-relaxed text-muted sm:mb-10 sm:text-base">
+            {t("pageIntro")}
+          </p>
+
+          <HomeBrandCards brands={cards} variant="page" />
+          <BrandsCatalogCta />
         </div>
-      </div>
-    </>
+      </section>
+    </div>
   );
 }

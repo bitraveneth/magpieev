@@ -17,10 +17,9 @@ export const HOME_CATEGORIES: HomeCategory[] = [
 ];
 
 export const BUDGET_CARD_LINKS = [
-  { labelKey: "budgetUnder40", budget: "under-40" },
-  { labelKey: "budget40_60", budget: "40-60" },
-  { labelKey: "budget60_80", budget: "60-80" },
-  { labelKey: "budget80_100", budget: "80-100" },
-  { labelKey: "budgetOver100", budget: "over-100" },
-  { labelKey: "budgetAll", budget: null },
+  { labelKey: "budgetUnder40", budget: "under-40", image: "/images/budget/under-40.webp" },
+  { labelKey: "budget40_60", budget: "40-60", image: "/images/budget/40-60.webp" },
+  { labelKey: "budget60_80", budget: "60-80", image: "/images/budget/60-80.webp" },
+  { labelKey: "budget80_100", budget: "80-100", image: "/images/budget/80-100.webp" },
+  { labelKey: "budgetOver100", budget: "over-100", image: "/images/budget/over-100.webp" },
 ] as const;

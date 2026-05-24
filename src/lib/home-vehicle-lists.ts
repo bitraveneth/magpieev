@@ -7,7 +7,7 @@ import {
 import { getFeaturedVehicles, getAllVehicles } from "@/lib/vehicles";
 import type { Vehicle } from "@/types/vehicle";
 
-export const HOME_VEHICLE_PREVIEW = 4;
+export const HOME_VEHICLE_PREVIEW = 6;
 
 export type HomeVehicleListKind = "featured" | "views" | "inquiries";
 

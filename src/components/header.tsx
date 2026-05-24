@@ -11,6 +11,7 @@ import { useEffect, useState } from "react";
 const menuLinks = [
   { href: "/vehicles", key: "vehicles" as const },
   { href: "/brands", key: "brands" as const },
+  { href: "/blog", key: "blog" as const },
   { href: "/about", key: "about" as const },
   { href: "/contact", key: "contact" as const },
 ];

@@ -1,5 +1,6 @@
 import { brands } from "@/data/brands";
 import { vehicles } from "@/data/vehicles";
+import { HOME_BRAND_SLUGS, isActiveBrand } from "@/lib/brand-logos";
 import { BUDGET_FILTERS, RANGE_FILTERS } from "@/lib/filter-config";
 import type {
   BodyType,
@@ -29,7 +30,15 @@ export function getBrandBySlug(slug: string) {
 }
 
 export function getAllBrands() {
-  return brands;
+  return brands.filter(
+    (b) => isActiveBrand(b.slug) && vehicles.some((v) => v.brandSlug === b.slug)
+  );
+}
+
+export function getHomeBrands() {
+  return HOME_BRAND_SLUGS.map((slug) => brands.find((b) => b.slug === slug)).filter(
+    (b): b is (typeof brands)[number] => b != null
+  );
 }
 
 export function getAllVehicleSlugs(): string[] {

@@ -6,7 +6,8 @@
     "dev": "next dev",
     "dev:clean": "node scripts/kill-dev-port.mjs && next dev",
     "sync:hero-images": "node scripts/sync-hero-images.mjs",
-    "prebuild": "node scripts/sync-hero-images.mjs",
+    "sync:budget-images": "node scripts/sync-budget-images.mjs",
+    "prebuild": "node scripts/sync-hero-images.mjs && node scripts/sync-budget-images.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -14,6 +15,7 @@
     "import:images": "node scripts/assign-vehicle-images.mjs"
   },
   "dependencies": {
+    "flag-icons": "^7.5.0",
     "lucide-react": "^1.16.0",
     "next": "16.2.6",
     "next-intl": "^4.12.0",

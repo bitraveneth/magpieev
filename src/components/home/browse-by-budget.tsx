@@ -1,8 +1,11 @@
-import { HomeSectionHeading } from "@/components/home/home-section-heading";
 import { BUDGET_CARD_LINKS } from "@/lib/home-nav";
+import { cn } from "@/lib/cn";
 import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
-import { ImageIcon, Wallet } from "lucide-react";
+
+/** Front half — nose inset left, rear flush to card edge. */
+const CAR_FRONT =
+  "budget-card-car absolute top-0 bottom-0 -left-[45%] h-full w-[325%] max-w-none object-cover object-[50%_72%]";
 
 export async function BrowseByBudget() {
   const t = await getTranslations("home");
@@ -13,47 +16,42 @@ export async function BrowseByBudget() {
       className="home-section home-section--compact-top scroll-mt-28"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <HomeSectionHeading
-          icon={Wallet}
-          title={t("browseByBudget")}
-          subtitle={t("browseByBudgetSubtitle")}
-        />
+        <h1 className="mb-6 text-center font-display text-[1.75rem] font-extrabold leading-[1.05] tracking-[-0.03em] text-neutral-900 sm:mb-8 sm:text-4xl lg:text-[2.25rem]">
+          {t("browseByBudget")}
+        </h1>
 
-        <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-5 lg:grid-cols-6 lg:gap-5">
-          {BUDGET_CARD_LINKS.map(({ labelKey, budget }) => {
-            const href = budget ? `/vehicles?budget=${budget}` : "/vehicles";
-            return (
+        <ul className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-5">
+          {BUDGET_CARD_LINKS.map(({ labelKey, budget, image }) => (
+            <li key={labelKey}>
               <Link
-                key={labelKey}
-                href={href}
-                className="hero-glass-card hero-glass-card-glow group relative overflow-hidden rounded-2xl"
+                href={`/vehicles?budget=${budget}`}
+                className={cn(
+                  "budget-card hero-glass-card hero-glass-card-glow relative flex aspect-[4/5] flex-col overflow-hidden rounded-2xl",
+                  "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy/35"
+                )}
               >
-                <div className="relative aspect-[5/4] overflow-hidden bg-gradient-to-br from-[#f0ebe3] via-background to-surface-elevated sm:aspect-[4/3]">
-                  <div
-                    className="absolute inset-0 opacity-[0.35]"
-                    style={{
-                      backgroundImage:
-                        "repeating-linear-gradient(-45deg, transparent, transparent 8px, rgba(10,37,64,0.04) 8px, rgba(10,37,64,0.04) 9px)",
-                    }}
-                    aria-hidden
-                  />
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent text-accent-foreground shadow-[0_6px_20px_rgba(99,91,255,0.35)] transition-all group-hover:brightness-110 sm:h-12 sm:w-12">
-                      <ImageIcon className="h-5 w-5 sm:h-6 sm:w-6" strokeWidth={1.75} aria-hidden />
-                    </span>
+                <div className="relative z-[1] min-h-0 flex-1 overflow-hidden">
+                  <div className="absolute bottom-0 left-3.5 right-0 top-2.5 overflow-hidden">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={image}
+                      alt={t(labelKey)}
+                      decoding="async"
+                      loading="lazy"
+                      className={CAR_FRONT}
+                    />
                   </div>
-                  <div
-                    className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-brand-navy/85 via-brand-navy/40 to-transparent pt-10"
-                    aria-hidden
-                  />
-                  <p className="absolute inset-x-0 bottom-0 z-10 px-3 pb-4 text-center text-sm font-bold leading-tight text-white sm:px-4 sm:pb-5 sm:text-base">
+                </div>
+
+                <div className="relative z-[1] flex h-9 shrink-0 items-center justify-center px-2 pb-2 pt-1">
+                  <p className="text-center text-[13px] font-bold leading-none tracking-tight text-neutral-900 sm:text-sm">
                     {t(labelKey)}
                   </p>
                 </div>
               </Link>
-            );
-          })}
-        </div>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

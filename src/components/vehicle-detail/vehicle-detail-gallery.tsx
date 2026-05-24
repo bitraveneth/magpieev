@@ -8,9 +8,11 @@ import { useState } from "react";
 export function VehicleDetailGallery({
   images,
   alt,
+  className,
 }: {
   images: string[];
   alt: string;
+  className?: string;
 }) {
   const [active, setActive] = useState(0);
   const count = images.length;
@@ -18,14 +20,14 @@ export function VehicleDetailGallery({
   const go = (dir: -1 | 1) => setActive((i) => (i + dir + count) % count);
 
   return (
-    <div className="vehicle-detail-gallery flex flex-col overflow-hidden bg-gradient-to-b from-white to-surface-elevated">
-      <div className="relative w-full aspect-[4/3] max-h-[min(22rem,52vh)] shrink-0 sm:max-h-[min(24rem,55vh)] lg:aspect-[5/4] lg:max-h-[26rem]">
+    <div className={cn("flex h-full min-h-0 flex-col", className)}>
+      <div className="relative min-h-[280px] flex-1 bg-[#f8f9fb] sm:min-h-[340px] lg:min-h-[400px]">
         <Image
           src={images[active]}
           alt={alt}
           fill
-          className="object-contain object-center p-4 sm:p-5"
-          sizes="(max-width: 1280px) 55vw, 640px"
+          className="object-contain object-center p-5 sm:p-8"
+          sizes="(max-width: 1024px) 100vw, 560px"
           priority
         />
         {count > 1 && (
@@ -33,7 +35,7 @@ export function VehicleDetailGallery({
             <button
               type="button"
               onClick={() => go(-1)}
-              className="absolute left-3 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-surface/95 text-brand-navy shadow-md ring-1 ring-border sm:left-4 sm:h-10 sm:w-10"
+              className="absolute left-3 top-1/2 z-10 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-white text-brand-navy shadow-md ring-1 ring-black/5 sm:left-4"
               aria-label="Previous"
             >
               <ChevronLeft className="h-5 w-5" />
@@ -41,27 +43,30 @@ export function VehicleDetailGallery({
             <button
               type="button"
               onClick={() => go(1)}
-              className="absolute right-3 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-surface/95 text-brand-navy shadow-md ring-1 ring-border sm:right-4 sm:h-10 sm:w-10"
+              className="absolute right-3 top-1/2 z-10 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-white text-brand-navy shadow-md ring-1 ring-black/5 sm:right-4"
               aria-label="Next"
             >
               <ChevronRight className="h-5 w-5" />
             </button>
+            <span className="absolute bottom-3 right-3 rounded-full bg-brand-navy/75 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur-sm">
+              {active + 1} / {count}
+            </span>
           </>
         )}
       </div>
       {count > 1 && (
-        <div className="flex shrink-0 gap-2 overflow-x-auto border-t border-border bg-surface px-4 py-2.5 scrollbar-none sm:px-5">
+        <div className="flex shrink-0 gap-2 overflow-x-auto border-t border-border/60 px-4 py-3 scrollbar-none">
           {images.map((src, i) => (
             <button
               key={`${src}-${i}`}
               type="button"
               onClick={() => setActive(i)}
               className={cn(
-                "relative h-12 w-[4.25rem] shrink-0 overflow-hidden rounded-md transition sm:h-14 sm:w-20",
-                i === active ? "ring-2 ring-accent" : "opacity-50 hover:opacity-100"
+                "relative h-14 w-20 shrink-0 overflow-hidden rounded-lg bg-zinc-100 sm:h-16 sm:w-24",
+                i === active ? "ring-2 ring-accent" : "opacity-45 hover:opacity-100"
               )}
             >
-              <Image src={src} alt="" fill className="object-cover" sizes="80px" />
+              <Image src={src} alt="" fill className="object-cover" sizes="96px" />
             </button>
           ))}
         </div>

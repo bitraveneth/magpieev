@@ -139,9 +139,9 @@ export function HeroSearch({
         </div>
 
         {open && popularSearches.length > 0 && (
-          <div className="hero-glass-search absolute left-0 right-0 top-full z-30 mt-2 overflow-hidden rounded-xl text-white shadow-[0_16px_40px_rgba(0,0,0,0.22)]">
+          <div className="hero-glass-search absolute left-0 right-0 top-full z-30 mt-2 overflow-hidden rounded-xl shadow-[0_16px_40px_rgba(0,0,0,0.22)]">
             <span className="hero-glass-search-shine" aria-hidden />
-            <p className="relative z-10 px-4 pt-3 text-[0.65rem] font-semibold uppercase tracking-wider text-white/75">
+            <p className="relative z-10 px-4 pt-3 text-[0.65rem] font-semibold uppercase tracking-wider text-brand-navy/70">
               {t("heroPopularSearches")}
             </p>
             <ul className="relative z-10 p-1.5">
@@ -149,7 +149,7 @@ export function HeroSearch({
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="block rounded-lg px-3 py-2.5 text-sm text-white hover:bg-white/12"
+                    className="block rounded-lg px-3 py-2.5 text-sm text-brand-navy transition-colors duration-200 hover:text-accent"
                     onMouseDown={(e) => e.preventDefault()}
                   >
                     {item.label}

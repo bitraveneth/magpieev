@@ -20,7 +20,7 @@ export async function VehicleGrid({
   }
 
   return (
-    <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 lg:gap-7 xl:grid-cols-4 xl:gap-8">
+    <div className="grid grid-cols-1 gap-4 overflow-visible sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 xl:gap-5">
       {vehicles.map((v) => (
         <VehicleCard key={v.slug} vehicle={v} locale={locale} />
       ))}

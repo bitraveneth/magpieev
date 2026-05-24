@@ -47,6 +47,25 @@ export type HeroCarDisplay = {
   height: number;
 };
 
+function heroImageSrc(
+  cfg: (typeof HERO_CONFIG)[number],
+  manifest: HeroManifest | null,
+  vehicle: Vehicle | undefined
+): string {
+  const heroPath = path.join(HERO_PUBLIC_DIR, cfg.file);
+  if (fs.existsSync(heroPath)) {
+    const v = manifest?.version;
+    return v
+      ? `/images/hero/${cfg.file}?v=${v}`
+      : `/images/hero/${cfg.file}`;
+  }
+
+  const fallback = vehicle?.images?.[0];
+  if (fallback) return fallback;
+
+  return `/images/hero/${cfg.file}`;
+}
+
 function toDisplay(
   vehicle: Vehicle | undefined,
   cfg: (typeof HERO_CONFIG)[number],
@@ -55,13 +74,9 @@ function toDisplay(
   side: "left" | "right"
 ): HeroCarDisplay {
   const dims = manifest?.[side];
-  const v = manifest?.version;
-  const src = v
-    ? `/images/hero/${cfg.file}?v=${v}`
-    : `/images/hero/${cfg.file}`;
 
   return {
-    src,
+    src: heroImageSrc(cfg, manifest, vehicle),
     name: vehicle?.name[locale] ?? vehicle?.name.en ?? cfg.fallbackName,
     href: `/vehicles/${vehicle?.slug ?? cfg.slug}`,
     width: dims?.width ?? cfg.width,

@@ -51,6 +51,17 @@
       "description": {
         "en": "Dongfeng premium EV brand — contact for Voyah pricing (file pending re-upload)."
       }
+    },
+    {
+      "slug": "xpeng",
+      "name": {
+        "en": "XPeng"
+      },
+      "country": "China",
+      "logoInitials": "XP",
+      "description": {
+        "en": "Smart EVs with advanced driver assistance — contact for export pricing and availability."
+      }
     }
   ],
   "vehicles": [

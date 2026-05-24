@@ -41,6 +41,13 @@ async function optimizeHero(inputPath, outputPath) {
 
 async function main() {
   if (!fs.existsSync(SRC)) {
+    const hasOutputs = [LYNK_FILE, BYD_FILE].every((f) =>
+      fs.existsSync(path.join(DEST, f))
+    );
+    if (hasOutputs) {
+      console.log("No source folder; keeping existing hero images in", DEST);
+      return;
+    }
     console.log("No folder at", SRC);
     process.exit(1);
   }

@@ -158,24 +158,44 @@ export function VehicleDetailColorPicker({
   if (compact) {
     return (
       <div className={cn("vehicle-detail-color-picker shrink-0", className)}>
-        <p className="text-xs font-bold uppercase tracking-[0.12em] text-brand-navy sm:text-sm">
-          {t("detailChooseColour")}
-        </p>
-        <div className="mt-3 grid grid-cols-4 gap-3 sm:grid-cols-4 sm:gap-3.5">
+        <p className="text-sm font-semibold text-brand-navy">{t("detailChooseColour")}</p>
+        <div className="mt-3 flex flex-wrap gap-2.5">
           {exteriors.map(({ name, hex }) => (
-            <ColorSwatchButton
+            <button
               key={name}
-              hex={hex}
-              label={name}
-              compact
-              selected={exterior === name}
+              type="button"
+              title={name}
+              aria-pressed={exterior === name}
               onClick={() => {
                 setExterior(name);
                 setInterior("");
               }}
-            />
+              className={cn(
+                "relative h-11 w-11 rounded-full border-2 shadow-sm transition sm:h-12 sm:w-12",
+                isLightColor(hex) ? "border-zinc-300" : "border-zinc-600/60",
+                exterior === name
+                  ? "ring-2 ring-accent ring-offset-2"
+                  : "opacity-80 hover:opacity-100"
+              )}
+              style={{ backgroundColor: hex }}
+            >
+              {exterior === name ? (
+                <span className="absolute inset-0 flex items-center justify-center">
+                  <Check
+                    className={cn(
+                      "h-4 w-4",
+                      isLightColor(hex) ? "text-zinc-800" : "text-white"
+                    )}
+                    strokeWidth={3}
+                  />
+                </span>
+              ) : null}
+            </button>
           ))}
         </div>
+        <p className="mt-2.5 text-sm text-zinc-600">
+          {t("detailSelectedColour", { colour: exterior })}
+        </p>
       </div>
     );
   }

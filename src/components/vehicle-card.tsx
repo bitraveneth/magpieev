@@ -1,7 +1,6 @@
-import { HomeProductCard } from "@/components/home/home-product-card";
+import { CatalogVehicleCard } from "@/components/catalog/catalog-vehicle-card";
 import type { Vehicle } from "@/types/vehicle";
 
-/** Catalog grid card — 6 spec chips + views / enquiries */
 export async function VehicleCard({
   vehicle,
   locale,
@@ -9,7 +8,5 @@ export async function VehicleCard({
   vehicle: Vehicle;
   locale: string;
 }) {
-  return (
-    <HomeProductCard vehicle={vehicle} locale={locale} maxSpecs={6} />
-  );
+  return <CatalogVehicleCard vehicle={vehicle} locale={locale} />;
 }

@@ -1,12 +1,13 @@
 import { BrowseByBudget } from "@/components/home/browse-by-budget";
-import { HomePopularVehicles } from "@/components/home/home-popular-vehicles";
+import { HomeExploreVehicles } from "@/components/home/home-explore-vehicles";
 import { HomeHeroBelowSearch } from "@/components/home/home-hero-below-search";
-import { FeaturedSpotlight } from "@/components/home/featured-spotlight";
 import { HomeHeroSection } from "@/components/home/home-hero-section";
+import { HomeBlogSection } from "@/components/home/home-blog-section";
 import { HomeBrandsSection } from "@/components/home/home-brands-section";
 import { HomeNewsletter } from "@/components/home/home-newsletter";
+import { HomeTestimonialsSection } from "@/components/home/home-testimonials-section";
 import { HomeTrustSection } from "@/components/home/home-trust-section";
-import { getAllBrands } from "@/lib/vehicles";
+import { getHomeBrands } from "@/lib/vehicles";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function HomePage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const brands = getAllBrands();
+  const brands = getHomeBrands();
 
   return (
     <>
@@ -31,11 +32,11 @@ export default async function HomePage({ params }: Props) {
       <div className="bg-background pt-[3.5rem] md:pt-[5.25rem]">
         <HomeHeroBelowSearch />
         <BrowseByBudget />
-        <FeaturedSpotlight locale={locale} />
-        <HomePopularVehicles locale={locale} variant="views" />
-        <HomePopularVehicles locale={locale} variant="inquiries" />
+        <HomeExploreVehicles locale={locale} />
         <HomeTrustSection />
+        <HomeTestimonialsSection />
         <HomeBrandsSection brands={brands} locale={locale} />
+        <HomeBlogSection />
         <HomeNewsletter />
       </div>
     </>
