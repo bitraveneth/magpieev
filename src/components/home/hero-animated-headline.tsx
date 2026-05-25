@@ -24,10 +24,10 @@ export function HeroAnimatedHeadline({
   singleLine?: boolean;
 }) {
   const titleClass = cn(
-    "font-display font-extrabold leading-[1.05] text-white",
+    "font-display font-extrabold text-white",
     singleLine
-      ? "text-[clamp(1.65rem,4.2vw,3.25rem)] whitespace-nowrap md:text-[clamp(2rem,3.8vw,3.5rem)]"
-      : "text-[clamp(2rem,8vw,3.25rem)] md:text-[clamp(2.35rem,4.5vw,3.5rem)]"
+      ? "text-[clamp(1.65rem,4.2vw,3.25rem)] whitespace-nowrap leading-[1.05] md:text-[clamp(2rem,3.8vw,3.5rem)]"
+      : "text-[clamp(1.75rem,7vw,3rem)] leading-[1.15] md:text-[clamp(2.35rem,4.5vw,3.5rem)] md:leading-[1.05]"
   );
 
   const capsClass = "uppercase tracking-tight";
@@ -36,7 +36,7 @@ export function HeroAnimatedHeadline({
 
   const layoutClass = cn(
     "inline-flex items-baseline gap-x-[0.2em]",
-    singleLine && "flex-nowrap"
+    singleLine ? "flex-nowrap" : "flex-wrap justify-center gap-y-1"
   );
 
   const [phraseIndex, setPhraseIndex] = useState(0);

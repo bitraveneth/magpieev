@@ -5,7 +5,7 @@ import { CarFront, MessageCircle, Sparkles, TrendingUp } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 const ICON_WRAP =
-  "flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent text-white shadow-[0_8px_24px_rgba(99,91,255,0.3)] sm:h-14 sm:w-14";
+  "flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-accent text-white shadow-[0_8px_24px_rgba(99,91,255,0.3)] sm:h-14 sm:w-14 sm:rounded-xl";
 
 const actions = [
   {
@@ -45,16 +45,16 @@ export function HomeHeroBelowSearch() {
             <Link
               key={titleKey}
               href={href}
-              className="hero-glass-card hero-glass-card-glow group relative flex h-full min-h-[10rem] flex-col rounded-2xl p-5 sm:min-h-[11rem] sm:p-6"
+              className="hero-glass-card hero-glass-card-glow group relative flex h-full min-h-[8.5rem] flex-col rounded-2xl p-4 sm:min-h-[11rem] sm:p-6"
             >
               <div className={ICON_WRAP}>
-                <Icon className="h-5 w-5 sm:h-6 sm:w-6" strokeWidth={2} />
+                <Icon className="h-4 w-4 sm:h-6 sm:w-6" strokeWidth={2} />
               </div>
 
-              <h3 className="relative z-10 mt-4 line-clamp-2 font-display text-base font-bold leading-snug text-brand-navy sm:mt-5 sm:text-lg">
+              <h3 className="relative z-10 mt-3 line-clamp-2 font-display text-[0.9375rem] font-bold leading-snug text-brand-navy sm:mt-5 sm:text-lg">
                 {t(titleKey)}
               </h3>
-              <p className="relative z-10 mt-1.5 line-clamp-2 text-sm leading-snug text-muted">
+              <p className="relative z-10 mt-1 line-clamp-2 text-[0.8125rem] leading-snug text-muted sm:mt-1.5 sm:text-sm">
                 {t(descKey)}
               </p>
             </Link>

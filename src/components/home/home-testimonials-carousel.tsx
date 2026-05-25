@@ -167,7 +167,6 @@ export function HomeTestimonialsCarousel({
   return (
     <div ref={rootRef} className={cn("home-tp", inView && "home-tp--in-view")}>
       <header className="home-tp-hero">
-        <p className="home-tp-hero__eyebrow">{eyebrow}</p>
         <h2 id="home-testimonials-heading" className="home-tp-hero__title font-display">
           {heroTitle}
         </h2>

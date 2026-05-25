@@ -1,6 +1,7 @@
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { Providers } from "@/components/providers";
+import { FloatingActions } from "@/components/scroll-to-top";
 import { routing } from "@/i18n/routing";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
@@ -31,6 +32,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <FloatingActions />
       </Providers>
     </NextIntlClientProvider>
   );

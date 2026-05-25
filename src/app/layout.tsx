@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import {
+  Chakra_Petch,
   Inter,
   Manrope,
   Permanent_Marker,
@@ -30,6 +31,12 @@ const logoDoodle = Permanent_Marker({
   subsets: ["latin"],
 });
 
+const chakraPetch = Chakra_Petch({
+  variable: "--font-chakra",
+  weight: ["400", "700"],
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
   title: {
     template: "%s | Magpie EV",
@@ -47,7 +54,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${inter.variable} ${manrope.variable} ${logoRacing.variable} ${logoDoodle.variable} min-h-full flex flex-col antialiased`}
+        className={`${inter.variable} ${manrope.variable} ${logoRacing.variable} ${logoDoodle.variable} ${chakraPetch.variable} min-h-full flex flex-col antialiased`}
       >
         {children}
       </body>

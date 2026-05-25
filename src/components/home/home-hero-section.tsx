@@ -2,6 +2,7 @@ import { HeroAnimatedHeadline } from "@/components/home/hero-animated-headline";
 import { HeroSearch } from "@/components/hero-search";
 import { getHeroDisplayCars, type HeroCarDisplay } from "@/lib/hero-cars";
 import { getLocalized } from "@/lib/content";
+import { buildSearchIndex } from "@/lib/search-index";
 import { getFeaturedVehicles } from "@/lib/vehicles";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
@@ -12,21 +13,23 @@ const CAR_IMG_CLASS =
   "h-[12rem] w-auto max-w-full object-contain object-bottom drop-shadow-[0_14px_32px_rgba(0,0,0,0.22)] sm:h-[13.5rem] lg:h-[15rem]";
 
 const HERO_SUBTITLE_CLASS =
-  "mt-3 w-full text-center text-sm font-medium leading-snug tracking-wide text-white sm:text-base md:mt-3.5 md:text-[1.0625rem]";
+  "mt-3 w-full text-center text-[0.9375rem] font-semibold leading-snug tracking-wide text-white/90 sm:text-base md:mt-3.5 md:text-[1.0625rem] md:font-medium md:text-white";
 
 function HeroCopyBlock({
   prefix,
   phrases,
   subtitle,
+  singleLine = false,
 }: {
   prefix: string;
   phrases: string[];
   subtitle: string;
+  singleLine?: boolean;
 }) {
   return (
     <div className="inline-flex max-w-full flex-col items-stretch text-center">
       <div className="flex justify-center">
-        <HeroAnimatedHeadline prefix={prefix} phrases={phrases} singleLine />
+        <HeroAnimatedHeadline prefix={prefix} phrases={phrases} singleLine={singleLine} />
       </div>
       {subtitle.trim() ? (
         <p className={HERO_SUBTITLE_CLASS}>{subtitle}</p>
@@ -72,6 +75,8 @@ export async function HomeHeroSection() {
     href: `/vehicles/${v.slug}`,
   }));
 
+  const searchIndex = buildSearchIndex(locale);
+
   const rotatePhrases = [
     t("heroRotate1"),
     t("heroRotate2"),
@@ -82,7 +87,7 @@ export async function HomeHeroSection() {
 
   return (
     <section className="relative overflow-x-clip bg-accent text-white">
-      <div className="flex justify-center px-5 pb-16 pt-2 md:hidden">
+      <div className="flex justify-center px-6 pb-28 pt-4 md:hidden">
         <HeroCopyBlock
           prefix={t("heroHeadlinePrefix")}
           phrases={rotatePhrases}
@@ -98,14 +103,16 @@ export async function HomeHeroSection() {
             prefix={t("heroHeadlinePrefix")}
             phrases={rotatePhrases}
             subtitle={t("heroSubtitle")}
+            singleLine
           />
         </div>
         <HeroCarFigure car={carRight} />
       </div>
 
-      <div className="absolute bottom-0 left-1/2 z-30 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 translate-y-1/2 md:max-w-xl">
+      <div className="absolute bottom-0 left-1/2 z-30 w-[calc(100%-3rem)] max-w-md -translate-x-1/2 translate-y-1/2 md:max-w-xl">
         <HeroSearch
           popularSearches={popularSearches}
+          searchIndex={searchIndex}
           variant="hero"
           minimal
         />

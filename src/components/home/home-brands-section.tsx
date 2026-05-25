@@ -1,13 +1,9 @@
-import { HomeSectionHeading } from "@/components/home/home-section-heading";
+import { HomeBrandCards } from "@/components/home/home-brand-cards";
+import { buildBrandCardData } from "@/lib/brand-card-data";
 import { Link } from "@/i18n/navigation";
-import { cn } from "@/lib/cn";
-import { getBrandLogoClassName, getBrandLogoSrc } from "@/lib/brand-logos";
-import { getLocalized } from "@/lib/content";
-import { getVehicleCountByBrand } from "@/lib/vehicles";
 import type { Brand } from "@/types/vehicle";
 import { getTranslations } from "next-intl/server";
 import { ArrowUpRight } from "lucide-react";
-import Image from "next/image";
 
 export async function HomeBrandsSection({
   brands,
@@ -17,65 +13,25 @@ export async function HomeBrandsSection({
   locale: string;
 }) {
   const t = await getTranslations("home");
+  const cards = buildBrandCardData(brands, locale, "home");
 
   return (
     <section className="home-section scroll-mt-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <HomeSectionHeading title={t("brandsTitle")} />
-
-        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3 xl:grid-cols-5 xl:gap-4">
-          {brands.map((brand) => {
-            const name = getLocalized(brand.name, locale);
-            const count = getVehicleCountByBrand(brand.slug);
-            const logoSrc = getBrandLogoSrc(brand.slug);
-
-            return (
-              <Link
-                key={brand.slug}
-                href={`/brands/${brand.slug}`}
-                className="brand-rail hero-glass-card hero-glass-card-glow group relative flex items-center gap-4 rounded-2xl py-5 pl-5 pr-4 sm:py-6 sm:pl-6"
-              >
-                <span
-                  className="absolute bottom-3 left-0 top-3 w-[3px] rounded-full bg-accent sm:bottom-3.5 sm:top-3.5"
-                  aria-hidden
-                />
-
-                <div className="flex min-w-0 flex-1 flex-col gap-2.5 pl-1">
-                  <div className="flex h-10 items-center sm:h-11">
-                    {logoSrc ? (
-                      <Image
-                        src={logoSrc}
-                        alt={name}
-                        width={160}
-                        height={64}
-                        className={getBrandLogoClassName(brand.slug, "home")}
-                      />
-                    ) : (
-                      <span className="font-display text-xl font-extrabold tracking-tight text-brand-navy">
-                        {name}
-                      </span>
-                    )}
-                  </div>
-
-                  <p className="text-sm font-medium text-muted">
-                    {t("brandsModelCount", { count })}
-                  </p>
-                </div>
-
-                <ArrowUpRight
-                  className={cn(
-                    "h-5 w-5 shrink-0 text-brand-navy transition-all duration-200",
-                    "opacity-0 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-70"
-                  )}
-                  aria-hidden
-                />
-                <span className="sr-only">
-                  {t("brandsExplore")} {name}
-                </span>
-              </Link>
-            );
-          })}
+        <div className="flex items-end justify-between gap-3">
+          <h2 className="min-w-0 text-brand-navy">
+            {t("brandsTitle")}
+          </h2>
+          <Link
+            href="/brands"
+            className="inline-flex shrink-0 items-center gap-1 pb-1 text-[0.8125rem] font-semibold text-brand-navy transition-colors hover:text-accent sm:gap-1.5 sm:text-sm"
+          >
+            {t("brandsShowAll")}
+            <ArrowUpRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" strokeWidth={2} aria-hidden />
+          </Link>
         </div>
+
+        <HomeBrandCards brands={cards} />
       </div>
     </section>
   );

@@ -20,8 +20,13 @@ export function HomeSectionHead({
   className?: string;
 }) {
   return (
-    <header className={cn("home-section-head", className)}>
-      <div className="home-section-head__copy">
+    <header
+      className={cn(
+        "home-section-head flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between",
+        className
+      )}
+    >
+      <div className="home-section-head__copy min-w-0">
         {eyebrow ? <p className="home-section-head__eyebrow">{eyebrow}</p> : null}
         <h2 className="home-section-head__title">{title}</h2>
         {subtitle ? <p className="home-section-head__subtitle">{subtitle}</p> : null}

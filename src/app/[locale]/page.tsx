@@ -29,7 +29,7 @@ export default async function HomePage({ params }: Props) {
   return (
     <>
       <HomeHeroSection />
-      <div className="bg-background pt-[3.5rem] md:pt-[5.25rem]">
+      <div className="bg-background pt-[5rem] md:pt-[5.25rem]">
         <HomeHeroBelowSearch />
         <BrowseByBudget />
         <HomeExploreVehicles locale={locale} />

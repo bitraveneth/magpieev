@@ -22,7 +22,7 @@ export function HomeSectionHeading({
   return (
     <header
       className={cn(
-        "flex flex-col gap-3",
+        "flex flex-col",
         centered ? "items-center text-center" : "items-start text-left",
         className
       )}
@@ -40,19 +40,19 @@ export function HomeSectionHeading({
           >
             <Icon className="h-5 w-5 sm:h-6 sm:w-6" strokeWidth={2} />
           </span>
-          <h2 className="font-display text-[1.75rem] font-extrabold leading-[1.05] tracking-[-0.03em] text-brand-navy sm:text-4xl lg:text-[2.25rem]">
+          <h2 className="text-brand-navy">
             {title}
           </h2>
         </div>
       ) : (
-        <h2 className="font-display text-[1.75rem] font-extrabold leading-[1.05] tracking-[-0.03em] text-brand-navy sm:text-3xl lg:text-[2rem]">
+        <h2 className="text-brand-navy">
           {title}
         </h2>
       )}
       {subtitle ? (
         <p
           className={cn(
-            "max-w-lg text-sm leading-relaxed text-muted sm:text-base",
+            "mt-3 max-w-lg text-[0.9375rem] leading-relaxed text-muted sm:mt-4 sm:text-base",
             centered && "mx-auto"
           )}
         >

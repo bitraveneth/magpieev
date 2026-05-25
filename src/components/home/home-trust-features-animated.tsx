@@ -11,6 +11,11 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
+export type TrustFeatureItem = {
+  title: string;
+  text: string;
+};
+
 const FEATURE_ICONS: LucideIcon[] = [
   ClipboardList,
   Ship,
@@ -20,11 +25,11 @@ const FEATURE_ICONS: LucideIcon[] = [
 ];
 
 function TrustFeatureRow({
-  text,
+  item,
   index,
   active,
 }: {
-  text: string;
+  item: TrustFeatureItem;
   index: number;
   active: boolean;
 }) {
@@ -39,12 +44,15 @@ function TrustFeatureRow({
       <span className="home-trust-feature__icon" aria-hidden>
         <Icon className="home-trust-feature__icon-svg" strokeWidth={2} />
       </span>
-      <span className="home-trust-feature__text">{text}</span>
+      <div className="min-w-0">
+        <p className="text-sm font-bold text-brand-navy">{item.title}</p>
+        <p className="mt-0.5 text-sm leading-relaxed text-muted">{item.text}</p>
+      </div>
     </li>
   );
 }
 
-export function HomeTrustFeaturesAnimated({ items }: { items: string[] }) {
+export function HomeTrustFeaturesAnimated({ items }: { items: TrustFeatureItem[] }) {
   const ref = useRef<HTMLUListElement>(null);
   const [active, setActive] = useState(false);
 
@@ -68,8 +76,8 @@ export function HomeTrustFeaturesAnimated({ items }: { items: string[] }) {
 
   return (
     <ul ref={ref} className="home-trust-features list-none p-0">
-      {items.map((text, index) => (
-        <TrustFeatureRow key={text} text={text} index={index} active={active} />
+      {items.map((item, index) => (
+        <TrustFeatureRow key={item.title} item={item} index={index} active={active} />
       ))}
     </ul>
   );

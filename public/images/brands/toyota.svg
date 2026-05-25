@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" fill="none">
+  <g fill="#EB0A1E">
+    <ellipse cx="40" cy="38" rx="34" ry="24"/>
+    <ellipse cx="40" cy="38" rx="28" ry="18" fill="#fff"/>
+    <ellipse cx="40" cy="38" rx="22" ry="13" fill="#EB0A1E"/>
+    <ellipse cx="40" cy="38" rx="16" ry="8" fill="#fff"/>
+    <ellipse cx="40" cy="38" rx="10" ry="5" fill="#EB0A1E"/>
+    <ellipse cx="40" cy="38" rx="5" ry="2.5" fill="#fff"/>
+  </g>
+  <text x="84" y="52" font-family="'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" fill="#0A2540" letter-spacing="4">TOYOTA</text>
+</svg>
