@@ -88,6 +88,39 @@ h6 {
   letter-spacing: -0.02em;
 }
 
+/* ── Typography scale ── */
+h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+h3 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+h4 {
+  font-size: 1.125rem;
+  line-height: 1.35;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+p {
+  line-height: 1.6;
+}
+
 /* Logo animations */
 @keyframes logo-icon-pulse-keyframes {
   0%,
@@ -194,355 +227,39 @@ h6 {
 }
 
 /* Footer — soft white → cream gradient */
-.site-footer {
-  position: relative;
-  margin-top: auto;
-  overflow: hidden;
-  color: var(--brand-navy);
-  background: var(--footer-grid-paper, #faf9f6);
-}
 
-.site-footer__sketch-art {
-  width: 100%;
-}
-
-.site-footer__blueprint {
-  --footer-grid-paper: #faf9f6;
-  --footer-grid-line: color-mix(in srgb, #6b8aad 9%, transparent);
-  --footer-grid-size: 16px;
-
-  background-color: var(--footer-grid-paper);
-  background-image:
-    linear-gradient(
-      180deg,
-      color-mix(in srgb, #fff 32%, transparent) 0%,
-      color-mix(in srgb, #fff 18%, transparent) 100%
-    ),
-    linear-gradient(var(--footer-grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--footer-grid-line) 1px, transparent 1px);
-  background-size:
-    100% 100%,
-    var(--footer-grid-size) var(--footer-grid-size),
-    var(--footer-grid-size) var(--footer-grid-size);
-  background-position: center, center top, center top;
-}
-
-@media (min-width: 768px) {
-  .site-footer__blueprint {
-    --footer-grid-size: 18px;
-  }
-}
-
-.site-footer__panel {
-  position: relative;
-  z-index: 1;
-  max-width: 80rem;
-  margin-inline: auto;
-  padding: 2.75rem 1.25rem 1.5rem;
-}
-
-@media (min-width: 640px) {
-  .site-footer__panel {
-    padding: 3.25rem 1.5rem 1.75rem;
-  }
-}
-
-@media (min-width: 1024px) {
-  .site-footer__panel {
-    padding: 3.5rem 2rem 2rem;
-  }
-}
-
-.site-footer__grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2rem;
-}
-
-@media (min-width: 640px) {
-  .site-footer__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2rem 1.75rem;
-  }
-
-  .site-footer__brand-col {
-    grid-column: 1 / -1;
-  }
-}
-
-@media (min-width: 1024px) {
-  .site-footer__grid {
-    grid-template-columns: minmax(0, 1.35fr) repeat(3, minmax(0, 1fr));
-    gap: 1.75rem 2.5rem;
-    align-items: start;
-  }
-
-  .site-footer__brand-col {
-    grid-column: auto;
-  }
-}
-
-.site-footer__brand-col {
-  min-width: 0;
-}
-
-.site-footer__motto {
-  margin: 0.875rem 0 0;
-  max-width: 16rem;
-  font-size: 0.8125rem;
-  line-height: 1.65;
-  color: color-mix(in srgb, var(--brand-navy) 58%, transparent);
-}
-
-@media (min-width: 640px) {
-  .site-footer__motto {
-    max-width: 18rem;
-    font-size: 0.875rem;
-  }
-}
-
-.site-footer__brand-col .site-footer__social {
-  margin-top: 1.25rem;
-}
-
-.site-footer__col {
-  min-width: 0;
-}
-
-.site-footer__heading {
-  margin: 0;
-  font-size: 0.6875rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: color-mix(in srgb, var(--brand-navy) 42%, transparent);
-}
-
-.site-footer__list {
-  margin: 0.875rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.site-footer__list li + li {
-  margin-top: 0.5rem;
-}
-
-.site-footer__link {
-  font-size: 0.8125rem;
-  font-weight: 500;
-  line-height: 1.4;
-  color: color-mix(in srgb, var(--brand-navy) 78%, transparent);
-  text-decoration: none;
-  transition: color 0.15s ease;
-}
-
-@media (min-width: 640px) {
-  .site-footer__link {
-    font-size: 0.875rem;
-  }
-}
-
-.site-footer__link:hover {
-  color: var(--brand-navy);
-}
-
-.site-footer__social {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.site-footer__social-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 0.25rem;
-  border: 1px solid color-mix(in srgb, var(--brand-navy) 14%, transparent);
-  color: color-mix(in srgb, var(--brand-navy) 55%, transparent);
-  background: color-mix(in srgb, #fff 55%, transparent);
-  transition:
-    border-color 0.15s ease,
-    color 0.15s ease,
-    background 0.15s ease;
-}
-
-.site-footer__social-link:hover {
-  border-color: color-mix(in srgb, var(--brand-navy) 28%, transparent);
-  color: var(--brand-navy);
-  background: #fff;
-}
-
-.site-footer__car-sketch {
-  position: relative;
-  display: flex;
-  flex-direction: column;
+/* Footer — giant brand text, edge-to-edge */
+.footer-brand-wrap {
   width: 100%;
   overflow: hidden;
+  line-height: 0;
+  margin-top: 1rem;
+  margin-bottom: -4%;
 }
 
-.site-footer__sketch-brand-slot {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: clamp(3.25rem, 11vw, 5.5rem);
-  padding: 0.25rem 1rem 0;
-  pointer-events: none;
-}
-
-.site-footer__sketch-brand {
-  position: relative;
-  z-index: 1;
-  margin: 0;
-  font-family: var(--font-logo-racing), var(--font-manrope), system-ui, sans-serif;
-  font-size: clamp(2rem, 10vw, 6.5rem);
-  font-weight: 800;
-  line-height: 0.95;
-  letter-spacing: 0.05em;
-  white-space: nowrap;
-  text-align: center;
-  color: transparent;
-  -webkit-text-stroke: 1.5px color-mix(in srgb, #5a7d9e 36%, transparent);
-  paint-order: stroke fill;
-  opacity: 0;
-  mix-blend-mode: multiply;
-  user-select: none;
-  will-change: opacity;
-  animation: footer-brand-show 14s linear infinite;
-}
-
-.site-footer__sketch-brand-ev {
-  -webkit-text-stroke-color: color-mix(in srgb, var(--accent) 40%, transparent);
-}
-
-.site-footer__sketch-copyright {
-  margin: 0;
-  padding: 0.875rem 1rem 1.35rem;
-  text-align: center;
-  font-size: 0.75rem;
-  font-weight: 500;
-  color: color-mix(in srgb, var(--muted) 88%, transparent);
-  background: var(--footer-grid-paper, #faf9f6);
-  border-top: 1px solid color-mix(in srgb, var(--brand-navy) 7%, transparent);
-}
-
-.site-footer__car-sketch-track {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  width: 100%;
-  min-height: clamp(12rem, 30vw, 20rem);
-  padding: 0 0 0.35rem;
-  overflow: hidden;
-  isolation: isolate;
-}
-
-@media (min-width: 768px) {
-  .site-footer__car-sketch-track {
-    min-height: clamp(13rem, 26vw, 22rem);
-  }
-}
-
-.site-footer__car-sketch-car {
-  width: min(1320px, 94vw);
-  flex-shrink: 0;
-  will-change: transform;
-  animation: footer-car-drive 14s linear infinite;
-}
-
-.site-footer__car-sketch-car :is(span) {
-  display: block !important;
-  width: 100% !important;
-  max-width: none !important;
-  background: transparent !important;
-}
-
-.site-footer__car-sketch-car img {
-  background: transparent !important;
-}
-
-.site-footer__car-sketch-img {
+.footer-brand-holo {
   display: block;
   width: 100%;
-  height: auto;
-  max-height: clamp(12rem, 32vw, 21rem);
-  object-fit: contain;
-  object-position: center bottom;
-  opacity: 1;
-  filter: contrast(1.08) saturate(0.65) brightness(0.92) sepia(0.15) hue-rotate(175deg);
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-chakra), system-ui, sans-serif;
+  font-size: 17.5vw;
+  font-weight: 400;
+  line-height: 0.85;
+  letter-spacing: 0.03em;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
+  paint-order: stroke fill;
+  transition: all 0.4s ease;
 }
 
-@media (min-width: 768px) {
-  .site-footer__car-sketch-img {
-    max-height: clamp(13rem, 28vw, 23rem);
-  }
-}
-
-@keyframes footer-car-drive {
-  0% {
-    transform: translate3d(108%, 0, 0);
-  }
-
-  82% {
-    transform: translate3d(-108%, 0, 0);
-  }
-
-  /* Hold off-screen left — MAGPIE EV visible above */
-  82%,
-  90% {
-    transform: translate3d(-108%, 0, 0);
-  }
-
-  90.001%,
-  100% {
-    transform: translate3d(108%, 0, 0);
-  }
-}
-
-@keyframes footer-brand-show {
-  /* Hidden while car is on the lane */
-  0%,
-  81% {
-    opacity: 0;
-  }
-
-  /* Car gone — watermark fades in */
-  82%,
-  100% {
-    opacity: 0.9;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .site-footer__car-sketch-car {
-    animation: none;
-    transform: none;
-  }
-
-  .site-footer__sketch-brand {
-    animation: none;
-    opacity: 0.9;
-  }
-}
-
-.site-footer__car-sketch-ground {
-  position: absolute;
-  z-index: 2;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: color-mix(in srgb, var(--brand-navy) 32%, transparent);
-  box-shadow: 0 -1px 0 color-mix(in srgb, var(--brand-navy) 10%, transparent);
+.footer-brand-wrap:hover .footer-brand-holo {
+  -webkit-text-fill-color: rgba(255, 255, 255, 0.6);
+  -webkit-text-stroke: 0;
 }
 
 /* Home page blocks — same bg as page, no dividers */
@@ -553,14 +270,21 @@ h6 {
 
 @media (min-width: 640px) {
   .home-section {
-    padding-top: 3rem;
-    padding-bottom: 3rem;
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .home-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
   }
 }
 
 .home-section--first {
   padding-top: 0;
-  padding-bottom: 1.5rem;
+  padding-bottom: 1rem;
 }
 
 @media (min-width: 640px) {
@@ -606,19 +330,12 @@ h6 {
 
 /* Home — section headers (blog, etc.) */
 .home-section-head {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
   margin-bottom: 1.5rem;
 }
 
 @media (min-width: 640px) {
   .home-section-head {
-    flex-direction: row;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 1.5rem;
-    margin-bottom: 1.75rem;
+    margin-bottom: 2rem;
   }
 }
 
@@ -627,7 +344,7 @@ h6 {
 }
 
 .home-section-head__eyebrow {
-  margin: 0 0 0.5rem;
+  margin: 0 0 0.625rem;
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -637,25 +354,14 @@ h6 {
 
 .home-section-head__title {
   margin: 0;
-  font-family: var(--font-manrope), system-ui, sans-serif;
-  font-size: 1.75rem;
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: -0.03em;
   color: var(--brand-navy);
 }
 
-@media (min-width: 640px) {
-  .home-section-head__title {
-    font-size: 2.25rem;
-  }
-}
-
 .home-section-head__subtitle {
-  margin: 0.65rem 0 0;
+  margin: 0.75rem 0 0;
   max-width: 36rem;
   font-size: 0.9375rem;
-  line-height: 1.55;
+  line-height: 1.6;
   color: var(--muted);
 }
 
@@ -833,7 +539,7 @@ h6 {
   z-index: 1;
   margin-inline: auto;
   max-width: 36rem;
-  padding: 2rem 1.25rem 1.75rem;
+  padding: 1.5rem 1.25rem;
   text-align: center;
 }
 
@@ -853,40 +559,35 @@ h6 {
 }
 
 .home-newsletter-panel__title {
-  margin: 0.5rem 0 0;
-  font-family: var(--font-manrope), system-ui, sans-serif;
-  font-size: 1.625rem;
-  font-weight: 800;
-  line-height: 1.12;
-  letter-spacing: -0.03em;
+  margin: 0;
   color: var(--brand-navy);
-}
-
-@media (min-width: 640px) {
-  .home-newsletter-panel__title {
-    font-size: 1.875rem;
-  }
 }
 
 .home-newsletter-panel__subtitle {
   margin: 0.65rem auto 0;
   max-width: 28rem;
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   line-height: 1.55;
   color: var(--muted);
 }
 
+@media (min-width: 480px) {
+  .home-newsletter-panel__subtitle {
+    font-size: 0.875rem;
+  }
+}
+
 .home-newsletter-form {
   display: flex;
-  flex-direction: column;
-  gap: 0.65rem;
-  margin-top: 1.5rem;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
 }
 
 @media (min-width: 640px) {
   .home-newsletter-form {
-    flex-direction: row;
-    align-items: stretch;
+    gap: 0;
     padding: 0.35rem;
     border-radius: 999px;
     border: 1px solid color-mix(in srgb, var(--accent) 18%, var(--border));
@@ -896,16 +597,23 @@ h6 {
 }
 
 .home-newsletter-form__input {
-  height: 3rem;
+  height: 2.5rem;
   flex: 1;
+  min-width: 0;
   border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--surface);
-  padding: 0 1.15rem;
+  padding: 0 1rem;
   font-size: 0.875rem;
   color: var(--brand-navy);
   outline: none;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-newsletter-form__input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+  font-size: 0.875rem;
 }
 
 @media (min-width: 640px) {
@@ -914,6 +622,11 @@ h6 {
     border: none;
     background: transparent;
     box-shadow: none;
+    font-size: 0.875rem;
+  }
+
+  .home-newsletter-form__input::placeholder {
+    font-size: 0.875rem;
   }
 }
 
@@ -923,13 +636,13 @@ h6 {
 }
 
 .home-newsletter-form__btn {
-  height: 3rem;
+  height: 2.5rem;
   flex-shrink: 0;
   border-radius: 999px;
   border: none;
   background: var(--accent);
-  padding: 0 1.5rem;
-  font-size: 0.875rem;
+  padding: 0 1rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   color: #fff;
   cursor: pointer;
@@ -1011,13 +724,15 @@ h6 {
 }
 
 .home-tp-hero__title {
-  margin-top: 0.75rem;
-  font-size: clamp(1.875rem, 4.2vw, 2.75rem);
-  font-weight: 800;
-  line-height: 1.06;
-  letter-spacing: -0.035em;
+  margin-top: 0.5rem;
   color: var(--brand-navy);
   text-wrap: balance;
+}
+
+@media (min-width: 640px) {
+  .home-tp-hero__title {
+    margin-top: 0.75rem;
+  }
 }
 
 .home-tp-hero__rating-pill {
@@ -1025,15 +740,24 @@ h6 {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem 0.625rem;
-  margin-top: 1.25rem;
-  padding: 0.5625rem 1.125rem;
-  border-radius: 999px;
+  gap: 0.375rem 0.5rem;
+  margin-top: 1rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: 0.75rem;
   border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--border));
   background: color-mix(in srgb, var(--accent-soft) 48%, var(--cream-card));
   box-shadow:
     0 4px 16px color-mix(in srgb, var(--accent) 8%, transparent),
     inset 0 1px 0 color-mix(in srgb, #fff 65%, transparent);
+}
+
+@media (min-width: 640px) {
+  .home-tp-hero__rating-pill {
+    gap: 0.5rem 0.625rem;
+    margin-top: 1.25rem;
+    padding: 0.5625rem 1.125rem;
+    border-radius: 999px;
+  }
 }
 
 .home-tp-hero__score {
@@ -1052,14 +776,16 @@ h6 {
 
 .home-tp-hero__count {
   width: 100%;
-  font-size: 0.8125rem;
-  line-height: 1.4;
+  font-size: 0.75rem;
+  line-height: 1.3;
   color: var(--muted);
 }
 
 @media (min-width: 520px) {
   .home-tp-hero__count {
     width: auto;
+    font-size: 0.8125rem;
+    line-height: 1.4;
     margin-left: 0.125rem;
     padding-left: 0.875rem;
     border-left: 1px solid color-mix(in srgb, var(--brand-navy) 10%, var(--border));
@@ -1091,7 +817,7 @@ h6 {
 .home-tp-carousel {
   position: relative;
   z-index: 1;
-  margin-top: 2.75rem;
+  margin-top: 2rem;
 }
 
 @media (min-width: 640px) {
@@ -1235,8 +961,8 @@ h6 {
   flex-direction: column;
   gap: 0.625rem;
   overflow: hidden;
-  padding: 1.15rem 1.25rem 1rem;
-  border-radius: 1.125rem;
+  padding: 1rem 1.125rem 0.875rem;
+  border-radius: 0.875rem;
   border: 1px solid color-mix(in srgb, var(--brand-navy) 8%, var(--border));
   background:
     linear-gradient(
@@ -1250,6 +976,13 @@ h6 {
   box-shadow:
     0 10px 32px rgba(10, 37, 64, 0.07),
     inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+@media (min-width: 640px) {
+  .home-testimonials-section .home-tp-card.hero-glass-card {
+    padding: 1.15rem 1.25rem 1rem;
+    border-radius: 1.125rem;
+  }
 }
 
 .home-testimonials-section .home-tp-card.hero-glass-card-glow {
@@ -1567,7 +1300,7 @@ h6 {
 
 .home-trust-feature {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.875rem;
   opacity: 0;
   transform: translateY(8px);
@@ -1597,6 +1330,7 @@ h6 {
   justify-content: center;
   width: 2.25rem;
   height: 2.25rem;
+  margin-top: 0.125rem;
   border-radius: 0.75rem;
   color: color-mix(in srgb, var(--accent) 68%, var(--brand-navy));
   background: color-mix(in srgb, var(--accent) 9%, var(--cream-card));
@@ -1625,9 +1359,7 @@ h6 {
 }
 
 .home-trust-title {
-  margin-top: 0;
-  font-size: clamp(1.75rem, 4vw, 2.75rem);
-  line-height: 1.08;
+  margin: 0;
 }
 
 
@@ -2544,7 +2276,7 @@ button.btn-brand-hover:hover svg {
 
 /* Vehicle catalog — full-width layout + sticky chrome */
 :root {
-  --site-header-height: 6.75rem;
+  --site-header-height: 4.5rem;
 }
 
 @media (min-width: 640px) {

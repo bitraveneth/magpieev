@@ -38,62 +38,39 @@ export function Header() {
 
   return (
     <>
-      <header className="site-header sticky top-0 z-50 bg-accent text-white shadow-[0_1px_0_rgba(0,0,0,0.12)]">
-        <div className="mx-auto max-w-7xl px-4 pt-4 pb-3 sm:px-6 sm:pt-5 sm:pb-4 lg:px-8">
-          <div className="flex flex-col gap-3">
-            <div className="flex items-center justify-between gap-3">
-              <Logo light className="shrink-0" />
+      <header className="site-header sticky top-0 z-50 bg-accent text-white">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6 sm:py-4 lg:px-8">
+          <Logo light className="shrink-0" />
 
-              <nav
-                className="hidden items-center justify-center gap-0.5 md:flex"
-                aria-label={t("menu")}
+          <nav
+            className="hidden items-center justify-center gap-0.5 md:flex"
+            aria-label={t("menu")}
+          >
+            {menuLinks.map(({ href, key }) => (
+              <Link
+                key={key}
+                href={href}
+                className={cn(
+                  "rounded-full px-3.5 py-2 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10 hover:text-white",
+                  isActive(pathname, href) && "bg-white/12 text-white"
+                )}
               >
-                {menuLinks.map(({ href, key }) => (
-                  <Link
-                    key={key}
-                    href={href}
-                    className={cn(
-                      "rounded-full px-3.5 py-2 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10 hover:text-white",
-                      isActive(pathname, href) && "bg-white/12 text-white"
-                    )}
-                  >
-                    {t(key)}
-                  </Link>
-                ))}
-              </nav>
+                {t(key)}
+              </Link>
+            ))}
+          </nav>
 
-              <div className="flex shrink-0 items-center gap-2">
-                <button
-                  type="button"
-                  className="inline-flex items-center gap-1.5 rounded-full border border-white/25 px-3 py-2 text-sm font-semibold text-white md:hidden"
-                  onClick={() => setOpen(true)}
-                  aria-expanded={open}
-                  aria-label={t("openMenu")}
-                >
-                  <Menu className="h-4 w-4" strokeWidth={2.25} />
-                  {t("menu")}
-                </button>
-                <LocaleSwitcher inverted />
-              </div>
-            </div>
-
-            <nav
-              className="flex items-center justify-center gap-1 overflow-x-auto pb-0.5 md:hidden"
-              aria-label={t("menu")}
+          <div className="flex shrink-0 items-center gap-3">
+            <button
+              type="button"
+              className="text-white/80 transition-colors hover:text-white md:hidden"
+              onClick={() => setOpen(true)}
+              aria-expanded={open}
+              aria-label={t("openMenu")}
             >
-              {menuLinks.map(({ href, key }) => (
-                <Link
-                  key={key}
-                  href={href}
-                  className={cn(
-                    "shrink-0 rounded-full px-3 py-1.5 text-xs font-semibold text-white/90 transition-colors hover:text-white",
-                    isActive(pathname, href) && "bg-white/12 text-white"
-                  )}
-                >
-                  {t(key)}
-                </Link>
-              ))}
-            </nav>
+              <Menu className="h-5 w-5" strokeWidth={2} />
+            </button>
+            <LocaleSwitcher inverted />
           </div>
         </div>
       </header>

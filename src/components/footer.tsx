@@ -1,8 +1,8 @@
-import { FooterSketchCar } from "@/components/footer-sketch-car";
 import { FooterSocialLinks } from "@/components/footer-social";
 import { Logo } from "@/components/logo";
 import { Link } from "@/i18n/navigation";
 import { LEGAL_PAGE_SLUGS } from "@/lib/legal-pages";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 const exploreLinks = [
@@ -35,62 +35,92 @@ export async function Footer() {
   };
 
   return (
-    <footer className="site-footer">
-      <div className="site-footer__sketch-art">
-        <div className="site-footer__blueprint">
-          <div className="site-footer__panel">
-            <div className="site-footer__grid">
-              <div className="site-footer__brand-col">
-                <Logo />
-                <p className="site-footer__motto">{t("motto")}</p>
-                <FooterSocialLinks labels={socialLabels} />
-              </div>
-
-              <nav className="site-footer__col" aria-label={t("explore")}>
-                <p className="site-footer__heading">{t("explore")}</p>
-                <ul className="site-footer__list">
-                  {exploreLinks.map(({ href, key }) => (
-                    <li key={href}>
-                      <Link href={href} className="site-footer__link">
-                        {nav(key)}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </nav>
-
-              <nav className="site-footer__col" aria-label={t("company")}>
-                <p className="site-footer__heading">{t("company")}</p>
-                <ul className="site-footer__list">
-                  {companyLinks.map(({ href, key }) => (
-                    <li key={href}>
-                      <Link href={href} className="site-footer__link">
-                        {nav(key)}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </nav>
-
-              <nav className="site-footer__col" aria-label={t("legal")}>
-                <p className="site-footer__heading">{t("legal")}</p>
-                <ul className="site-footer__list">
-                  {legalLinks.map(({ href, key }) => (
-                    <li key={href}>
-                      <Link href={href} className="site-footer__link">
-                        {t(key)}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </nav>
-            </div>
+    <footer className="relative mt-auto overflow-hidden bg-accent text-white">
+      <div className="mx-auto max-w-7xl px-5 pb-6 pt-10 sm:px-6 sm:pb-8 sm:pt-14 lg:px-8">
+        <div className="grid grid-cols-2 gap-y-8 gap-x-4 sm:gap-8 lg:grid-cols-5 lg:gap-12">
+          {/* Brand + copyright */}
+          <div className="col-span-2 lg:col-span-2">
+            <Logo light />
+            <p className="mt-3 max-w-xs text-sm leading-relaxed text-white/80 sm:mt-4">
+              {t("motto")}
+            </p>
+            <FooterSocialLinks labels={socialLabels} className="mt-4 sm:mt-5" />
+            <p className="mt-4 text-xs text-white/50">
+              {t("rights", { year })}
+            </p>
           </div>
 
-          <FooterSketchCar />
-        </div>
+          {/* Explore */}
+          <nav aria-label={t("explore")}>
+            <p className="text-xs font-bold uppercase tracking-[0.15em] text-white">
+              {t("explore")}
+            </p>
+            <ul className="mt-3 space-y-2 sm:mt-4 sm:space-y-2.5">
+              {exploreLinks.map(({ href, key }) => (
+                <li key={href}>
+                  <Link href={href} className="text-sm text-white/80 transition-colors hover:text-white">
+                    {nav(key)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
-        <p className="site-footer__sketch-copyright">{t("rights", { year })}</p>
+          {/* Company */}
+          <nav aria-label={t("company")}>
+            <p className="text-xs font-bold uppercase tracking-[0.15em] text-white">
+              {t("company")}
+            </p>
+            <ul className="mt-3 space-y-2 sm:mt-4 sm:space-y-2.5">
+              {companyLinks.map(({ href, key }) => (
+                <li key={href}>
+                  <Link href={href} className="text-sm text-white/80 transition-colors hover:text-white">
+                    {nav(key)}
+                  </Link>
+                </li>
+              ))}
+              <li className="hidden sm:list-item">
+                <span className="my-1 block h-px w-6 bg-white/15" />
+              </li>
+              {legalLinks.map(({ href, key }) => (
+                <li key={href} className="hidden sm:list-item">
+                  <Link href={href} className="text-sm text-white/80 transition-colors hover:text-white">
+                    {t(key)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          {/* Contact */}
+          <div className="col-span-2 lg:col-span-1">
+            <p className="text-xs font-bold uppercase tracking-[0.15em] text-white">
+              {t("contact")}
+            </p>
+            <ul className="mt-3 space-y-2.5 sm:mt-4">
+              <li className="flex items-start gap-2">
+                <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-white/60" strokeWidth={2} />
+                <span className="text-sm leading-snug text-white/80">{t("address")}</span>
+              </li>
+              <li className="flex items-center gap-2">
+                <Phone className="h-3.5 w-3.5 shrink-0 text-white/60" strokeWidth={2} />
+                <a href={`tel:${t("phone").replace(/\s/g, "")}`} className="text-sm text-white/80 transition-colors hover:text-white">
+                  {t("phone")}
+                </a>
+              </li>
+              <li className="flex items-center gap-2">
+                <Mail className="h-3.5 w-3.5 shrink-0 text-white/60" strokeWidth={2} />
+                <a href={`mailto:${t("email")}`} className="text-sm text-white/80 transition-colors hover:text-white">
+                  {t("email")}
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div className="footer-brand-wrap select-none" aria-hidden>
+        <p className="footer-brand-holo">MAGPIE EV</p>
       </div>
     </footer>
   );

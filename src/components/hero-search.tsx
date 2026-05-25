@@ -3,6 +3,7 @@
 import { HeroSearchTypewriter } from "@/components/hero-search-typewriter";
 import { Link, useRouter } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
+import type { SearchSuggestion } from "@/lib/search-index";
 import { Search } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useMemo, useRef, useState } from "react";
@@ -61,17 +62,40 @@ export type HeroSearchItem = {
   href: string;
 };
 
+function filterSuggestions(index: SearchSuggestion[], query: string, limit = 6): SearchSuggestion[] {
+  const q = query.toLowerCase().trim();
+  if (!q) return [];
+
+  const results: SearchSuggestion[] = [];
+  const brandMatches: SearchSuggestion[] = [];
+  const vehicleMatches: SearchSuggestion[] = [];
+
+  for (const item of index) {
+    const labelLower = item.label.toLowerCase();
+    const subLower = item.sub.toLowerCase();
+    if (labelLower.includes(q) || subLower.includes(q)) {
+      if (item.type === "brand") brandMatches.push(item);
+      else vehicleMatches.push(item);
+    }
+  }
+
+  results.push(...brandMatches.slice(0, 2));
+  results.push(...vehicleMatches.slice(0, limit - results.length));
+  return results.slice(0, limit);
+}
+
 export function HeroSearch({
   popularSearches,
+  searchIndex = [],
   variant = "dark",
   compact = false,
   minimal = false,
 }: {
   popularSearches: HeroSearchItem[];
+  searchIndex?: SearchSuggestion[];
   popularMakes?: never;
   variant?: "light" | "dark" | "hero";
   compact?: boolean;
-  /** Clean single-card search (no heavy tabs) */
   minimal?: boolean;
 }) {
   const t = useTranslations("home");
@@ -93,18 +117,73 @@ export function HeroSearch({
     [t]
   );
 
+  const suggestions = useMemo(
+    () => filterSuggestions(searchIndex, query),
+    [searchIndex, query]
+  );
+
+  const showSuggestions = query.trim().length > 0 && suggestions.length > 0;
+  const showPopular = !query.trim() && open && popularSearches.length > 0;
+
   const submit = () => {
     const q = query.trim();
-    router.push(q ? `/vehicles?search=${encodeURIComponent(q)}` : "/vehicles");
+    if (suggestions.length === 1) {
+      router.push(suggestions[0].href);
+    } else {
+      router.push(q ? `/vehicles?search=${encodeURIComponent(q)}` : "/vehicles");
+    }
     setOpen(false);
   };
+
+  const dropdownContent = showSuggestions ? (
+    <>
+      <p className="relative z-10 px-4 pt-3 text-[0.65rem] font-semibold uppercase tracking-wider text-brand-navy/60">
+        {t("heroPopularSearches")}
+      </p>
+      <ul className="relative z-10 p-1.5">
+        {suggestions.map((item) => (
+          <li key={item.href}>
+            <Link
+              href={item.href}
+              className="flex items-center justify-between rounded-lg px-3 py-2.5 text-sm transition-colors duration-200 hover:bg-accent/8"
+              onMouseDown={(e) => e.preventDefault()}
+            >
+              <span className="font-medium text-brand-navy">{item.label}</span>
+              <span className="ml-2 shrink-0 text-xs text-muted">
+                {item.type === "brand" ? item.sub : item.sub}
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </>
+  ) : showPopular ? (
+    <>
+      <p className="relative z-10 px-4 pt-3 text-[0.65rem] font-semibold uppercase tracking-wider text-brand-navy/60">
+        {t("heroPopularSearches")}
+      </p>
+      <ul className="relative z-10 p-1.5">
+        {popularSearches.map((item) => (
+          <li key={item.href}>
+            <Link
+              href={item.href}
+              className="block rounded-lg px-3 py-2.5 text-sm text-brand-navy transition-colors duration-200 hover:text-accent"
+              onMouseDown={(e) => e.preventDefault()}
+            >
+              {item.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </>
+  ) : null;
 
   if (minimal && hero) {
     return (
       <div ref={wrapRef} className="relative w-full">
         <div className="hero-glass-search relative overflow-hidden rounded-2xl p-5 sm:rounded-[1.125rem] sm:p-6">
           <span className="hero-glass-search-shine" aria-hidden />
-          <h2 className="relative z-10 text-base font-bold tracking-tight text-white sm:text-lg">
+          <h2 className="relative z-10 text-center text-base font-bold tracking-tight text-white sm:text-lg">
             {t("heroSearchTitle")}
           </h2>
 
@@ -118,9 +197,9 @@ export function HeroSearch({
             <div className="flex min-w-0 flex-1 items-center overflow-hidden rounded-full border border-white/35 bg-white/95 shadow-[0_2px_12px_rgba(0,0,0,0.08)] backdrop-blur-sm">
               <HeroSearchField
                 query={query}
-                onQueryChange={setQuery}
+                onQueryChange={(v) => { setQuery(v); setOpen(true); }}
                 onFocus={() => setOpen(true)}
-                onBlur={() => setTimeout(() => setOpen(false), 180)}
+                onBlur={() => setTimeout(() => setOpen(false), 200)}
                 typewriterPhrases={typewriterPhrases}
                 ariaLabel={t("heroSearchPlaceholder")}
                 typewriterClassName="text-[0.9375rem] sm:text-base"
@@ -135,28 +214,12 @@ export function HeroSearch({
               <Search className="h-5 w-5 sm:h-[1.35rem] sm:w-[1.35rem]" strokeWidth={2.25} />
             </button>
           </form>
-
         </div>
 
-        {open && popularSearches.length > 0 && (
+        {(showSuggestions || showPopular) && (
           <div className="hero-glass-search absolute left-0 right-0 top-full z-30 mt-2 overflow-hidden rounded-xl shadow-[0_16px_40px_rgba(0,0,0,0.22)]">
             <span className="hero-glass-search-shine" aria-hidden />
-            <p className="relative z-10 px-4 pt-3 text-[0.65rem] font-semibold uppercase tracking-wider text-brand-navy/70">
-              {t("heroPopularSearches")}
-            </p>
-            <ul className="relative z-10 p-1.5">
-              {popularSearches.map((item) => (
-                <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    className="block rounded-lg px-3 py-2.5 text-sm text-brand-navy transition-colors duration-200 hover:text-accent"
-                    onMouseDown={(e) => e.preventDefault()}
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            {dropdownContent}
           </div>
         )}
       </div>
@@ -211,9 +274,9 @@ export function HeroSearch({
           >
             <HeroSearchField
               query={query}
-              onQueryChange={setQuery}
+              onQueryChange={(v) => { setQuery(v); setOpen(true); }}
               onFocus={() => setOpen(true)}
-              onBlur={() => setTimeout(() => setOpen(false), 180)}
+              onBlur={() => setTimeout(() => setOpen(false), 200)}
               typewriterPhrases={typewriterPhrases}
               ariaLabel={t("heroSearchPlaceholder")}
               typewriterClassName={compact ? "text-sm" : "text-sm sm:text-[0.9375rem]"}
@@ -258,24 +321,9 @@ export function HeroSearch({
         </p>
       </div>
 
-      {open && popularSearches.length > 0 && (
+      {(showSuggestions || showPopular) && (
         <div className="absolute left-0 right-0 top-full z-30 mt-2 overflow-hidden rounded-xl border border-border bg-surface text-foreground shadow-[var(--shadow-md)]">
-          <p className="px-4 pt-3 text-xs font-bold uppercase tracking-wider text-muted">
-            {t("heroPopularSearches")}
-          </p>
-          <ul className="p-2">
-            {popularSearches.map((item) => (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className="block rounded-lg px-3 py-2 text-sm font-medium hover:bg-accent/10 hover:text-accent"
-                  onMouseDown={(e) => e.preventDefault()}
-                >
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          {dropdownContent}
         </div>
       )}
     </div>

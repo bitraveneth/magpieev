@@ -21,14 +21,14 @@ function FeatureCard({
   value: string;
 }) {
   return (
-    <article className="flex flex-col items-center rounded-2xl bg-zinc-50 px-4 py-5 text-center ring-1 ring-zinc-100">
-      <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white text-accent shadow-sm ring-1 ring-zinc-100">
-        <Icon className="h-5 w-5" strokeWidth={1.75} aria-hidden />
+    <article className="flex flex-col items-center rounded-xl bg-zinc-50 px-3 py-4 text-center ring-1 ring-zinc-100 sm:rounded-2xl sm:px-4 sm:py-5">
+      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-accent shadow-sm ring-1 ring-zinc-100 sm:h-11 sm:w-11">
+        <Icon className="h-4 w-4 sm:h-5 sm:w-5" strokeWidth={1.75} aria-hidden />
       </span>
-      <p className="mt-3 text-[0.6875rem] font-medium uppercase tracking-wide text-zinc-500">
+      <p className="mt-2.5 text-[0.625rem] font-medium uppercase tracking-wide text-zinc-500 sm:mt-3 sm:text-[0.6875rem]">
         {label}
       </p>
-      <p className="mt-1 font-display text-base font-bold leading-tight text-brand-navy">
+      <p className="mt-0.5 font-display text-[0.9375rem] font-bold leading-tight text-brand-navy sm:mt-1 sm:text-base">
         {value}
       </p>
     </article>

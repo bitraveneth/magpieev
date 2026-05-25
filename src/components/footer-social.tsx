@@ -65,14 +65,14 @@ export function FooterSocialLinks({
   className?: string;
 }) {
   return (
-    <ul className={cn("site-footer__social", className)}>
+    <ul className={cn("flex flex-wrap gap-2", className)}>
       {PLATFORMS.map((platform) => (
         <li key={platform}>
           <a
             href={siteConfig.social[platform]}
             target="_blank"
             rel="noopener noreferrer"
-            className="site-footer__social-link"
+            className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/25 text-white/75 transition-colors hover:border-white/50 hover:text-white"
             aria-label={labels[platform]}
           >
             <SocialIcon platform={platform} className="h-[1.05rem] w-[1.05rem]" />

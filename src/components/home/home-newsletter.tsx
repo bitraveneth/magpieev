@@ -23,9 +23,8 @@ export function HomeNewsletter() {
 
           <div className="home-newsletter-panel__inner">
             <header className="home-newsletter-panel__head">
-              <p className="home-newsletter-panel__eyebrow">{t("newsletterEyebrow")}</p>
               <h2 className="home-newsletter-panel__title">{t("newsletterTitle")}</h2>
-              <p className="home-newsletter-panel__subtitle">{t("newsletterSubtitle")}</p>
+              <p className="home-newsletter-panel__subtitle hidden sm:block">{t("newsletterSubtitle")}</p>
             </header>
 
             {status === "success" ? (
@@ -52,7 +51,7 @@ export function HomeNewsletter() {
               </form>
             )}
 
-            <p className="home-newsletter-panel__hint">{t("newsletterHint")}</p>
+            <p className="home-newsletter-panel__hint hidden sm:block">{t("newsletterHint")}</p>
           </div>
         </div>
       </div>

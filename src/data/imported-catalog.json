@@ -62,6 +62,39 @@
       "description": {
         "en": "Smart EVs with advanced driver assistance — contact for export pricing and availability."
       }
+    },
+    {
+      "slug": "changan",
+      "name": {
+        "en": "Changan"
+      },
+      "country": "China",
+      "logoInitials": "CA",
+      "description": {
+        "en": "Changan new-energy vehicles — SUVs, sedans, and crossovers with competitive export pricing."
+      }
+    },
+    {
+      "slug": "xiaomi",
+      "name": {
+        "en": "Xiaomi"
+      },
+      "country": "China",
+      "logoInitials": "Mi",
+      "description": {
+        "en": "Xiaomi smart electric vehicles — tech-forward EVs with cutting-edge connectivity and performance."
+      }
+    },
+    {
+      "slug": "toyota",
+      "name": {
+        "en": "Toyota"
+      },
+      "country": "Japan",
+      "logoInitials": "TY",
+      "description": {
+        "en": "Toyota electric and hybrid vehicles — trusted global reliability with next-gen EV technology."
+      }
     }
   ],
   "vehicles": [

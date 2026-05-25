@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" fill="none">
+  <g fill="#0A2540">
+    <path d="M40 4C21.2 4 6 19.2 6 38s15.2 34 34 34 34-15.2 34-34S58.8 4 40 4zm0 60.5c-14.6 0-26.5-11.9-26.5-26.5S25.4 11.5 40 11.5 66.5 23.4 66.5 38 54.6 64.5 40 64.5z"/>
+    <path d="M40 18c-11 0-20 9-20 20s9 20 20 20 20-9 20-20-9-20-20-20zm0 32.5c-6.9 0-12.5-5.6-12.5-12.5S33.1 25.5 40 25.5 52.5 31.1 52.5 38 46.9 50.5 40 50.5z"/>
+    <path d="M40 30a8 8 0 100 16 8 8 0 000-16z"/>
+    <text x="90" y="50" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="900" letter-spacing="3">CHANGAN</text>
+  </g>
+</svg>
